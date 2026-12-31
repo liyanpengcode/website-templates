@@ -1,0 +1,237 @@
+name: CI/CD Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+env:
+  JAVA_VERSION: '17'
+  # 选择部署目标: aws 或 gcp（通过 GitHub Variables 配置）
+  CLOUD_PROVIDER: ${{ vars.CLOUD_PROVIDER || 'gcp' }}
+
+jobs:
+  # ══════════════════════════════════════════
+  # 1. 测试
+  # ══════════════════════════════════════════
+  test:
+    name: Test
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: test123
+          MYSQL_DATABASE: webtemplate_test
+        ports: ['3306:3306']
+        options: --health-cmd="mysqladmin ping" --health-interval=10s --health-retries=5
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          java-version: ${{ env.JAVA_VERSION }}
+          distribution: temurin
+          cache: maven
+
+      - name: Test
+        run: |
+          mvn test \
+            -Dspring.datasource.url="jdbc:mysql://localhost:3306/webtemplate_test?useSSL=false" \
+            -Dspring.datasource.username=root \
+            -Dspring.datasource.password=test123
+
+      - name: Upload coverage to Codecov
+        uses: codecov/codecov-action@v4
+        if: always()
+        with:
+          token: ${{ secrets.CODECOV_TOKEN }}
+
+  # ══════════════════════════════════════════
+  # 2. 构建 & 推送镜像（AWS ECR）
+  # ══════════════════════════════════════════
+  build-aws:
+    name: Build → AWS ECR
+    runs-on: ubuntu-latest
+    needs: test
+    if: |
+      (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop') &&
+      vars.CLOUD_PROVIDER == 'aws'
+
+    outputs:
+      image_tag: ${{ steps.meta.outputs.version }}
+
+    permissions:
+      id-token: write   # OIDC免密登录AWS
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure AWS credentials (OIDC)
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
+          aws-region: ${{ secrets.AWS_REGION }}
+
+      - name: Login to ECR
+        id: login-ecr
+        uses: aws-actions/amazon-ecr-login@v2
+
+      - name: Build & Push
+        id: meta
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          push: true
+          tags: ${{ steps.login-ecr.outputs.registry }}/${{ secrets.ECR_REPOSITORY }}:${{ github.sha }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Update ECS Service
+        run: |
+          aws ecs update-service \
+            --cluster ${{ secrets.ECS_CLUSTER }} \
+            --service ${{ secrets.ECS_SERVICE }} \
+            --force-new-deployment \
+            --region ${{ secrets.AWS_REGION }}
+
+          # 等待部署完成
+          aws ecs wait services-stable \
+            --cluster ${{ secrets.ECS_CLUSTER }} \
+            --services ${{ secrets.ECS_SERVICE }} \
+            --region ${{ secrets.AWS_REGION }}
+          echo "✅ ECS 部署完成"
+
+      - name: Deploy frontend to S3 + invalidate CloudFront
+        run: |
+          # 上传前端静态文件
+          aws s3 sync ./frontend s3://${{ secrets.S3_FRONTEND_BUCKET }} \
+            --delete --cache-control "max-age=86400"
+
+          # 清除CDN缓存
+          aws cloudfront create-invalidation \
+            --distribution-id ${{ secrets.CLOUDFRONT_ID }} \
+            --paths "/*"
+
+  # ══════════════════════════════════════════
+  # 3. 构建 & 推送镜像（GCP Artifact Registry）
+  # ══════════════════════════════════════════
+  build-gcp:
+    name: Build → GCP Cloud Run
+    runs-on: ubuntu-latest
+    needs: test
+    if: |
+      (github.ref == 'refs/heads/main' || github.ref == 'refs/heads/develop') &&
+      (vars.CLOUD_PROVIDER == 'gcp' || vars.CLOUD_PROVIDER == '')
+
+    permissions:
+      id-token: write   # OIDC免密登录GCP
+      contents: read
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Authenticate to GCP (OIDC)
+        uses: google-github-actions/auth@v2
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WORKLOAD_IDENTITY_PROVIDER }}
+          service_account: ${{ secrets.GCP_SERVICE_ACCOUNT }}
+
+      - name: Setup gcloud
+        uses: google-github-actions/setup-gcloud@v2
+
+      - name: Configure Docker for Artifact Registry
+        run: gcloud auth configure-docker ${{ secrets.GCP_REGION }}-docker.pkg.dev --quiet
+
+      - name: Build & Push to Artifact Registry
+        uses: docker/build-push-action@v5
+        with:
+          context: .
+          push: true
+          tags: |
+            ${{ secrets.GCP_REGION }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/${{ secrets.GCP_REPO }}/${{ secrets.GCP_SERVICE }}:${{ github.sha }}
+            ${{ secrets.GCP_REGION }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/${{ secrets.GCP_REPO }}/${{ secrets.GCP_SERVICE }}:latest
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Deploy to Cloud Run
+        run: |
+          gcloud run deploy ${{ secrets.GCP_SERVICE }} \
+            --image "${{ secrets.GCP_REGION }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/${{ secrets.GCP_REPO }}/${{ secrets.GCP_SERVICE }}:${{ github.sha }}" \
+            --region ${{ secrets.GCP_REGION }} \
+            --platform managed \
+            --tag "v-$(echo ${{ github.sha }} | cut -c1-7)" \
+            --no-traffic \
+            --quiet
+
+          # 健康检查新版本（金丝雀部署）
+          NEW_URL=$(gcloud run services describe ${{ secrets.GCP_SERVICE }} \
+            --region ${{ secrets.GCP_REGION }} \
+            --format "value(status.traffic[0].url)")
+
+          echo "测试新版本: $NEW_URL"
+          curl -f "$NEW_URL/api/health" || exit 1
+
+          # 通过后切100%流量到新版本
+          gcloud run services update-traffic ${{ secrets.GCP_SERVICE }} \
+            --region ${{ secrets.GCP_REGION }} \
+            --to-latest
+          echo "✅ Cloud Run 部署完成"
+
+      - name: Deploy frontend to Cloud Storage
+        run: |
+          gsutil -m rsync -r -d ./frontend gs://${{ secrets.GCS_FRONTEND_BUCKET }}
+          gsutil -m setmeta -h "Cache-Control:public, max-age=86400" \
+            "gs://${{ secrets.GCS_FRONTEND_BUCKET }}/**"
+          # 刷新CDN缓存
+          gcloud compute url-maps invalidate-cdn-cache ${{ secrets.GCP_URL_MAP }} \
+            --path "/*" --async
+
+  # ══════════════════════════════════════════
+  # 4. Terraform 基础设施变更
+  # ══════════════════════════════════════════
+  terraform:
+    name: Terraform Plan/Apply
+    runs-on: ubuntu-latest
+    if: contains(github.event.head_commit.modified, 'infra/')
+    environment: infrastructure   # 需要手动审批
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+
+      - name: Terraform Init & Plan
+        run: |
+          cd infra/${{ env.CLOUD_PROVIDER }}
+          terraform init
+          terraform plan -out=tfplan
+
+      - name: Terraform Apply
+        if: github.ref == 'refs/heads/main'
+        run: |
+          cd infra/${{ env.CLOUD_PROVIDER }}
+          terraform apply tfplan
+
+  # ══════════════════════════════════════════
+  # 5. 部署完成通知
+  # ══════════════════════════════════════════
+  notify:
+    name: Notify
+    runs-on: ubuntu-latest
+    needs: [build-aws, build-gcp]
+    if: always()
+
+    steps:
+      - name: Send notification
+        uses: slackapi/slack-github-action@v1
+        with:
+          payload: |
+            {
+              "text": "${{ contains(needs.*.result, 'failure') && '❌ 部署失败' || '✅ 部署成功' }} | ${{ github.repository }} | ${{ github.ref_name }} | ${{ github.actor }}"
+            }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
