@@ -1,0 +1,28 @@
+{
+ "shared": {
+  "css/bootstrap.min.css": "css/bootstrap.min-8bec1b.css",
+  "css/animate.min.css": "css/animate.min-c8e211.css",
+  "css/prettyphoto.css": "css/prettyphoto-a1ae5a.css",
+  "css/font-awesome.css": "css/font-awesome-2a8ecc.css",
+  "css/font-awesome.min.css": "css/font-awesome.min-b71d1c.css",
+  "js/smoothscroll.js": "js/smoothscroll-54f770.js",
+  "js/html5shiv.js": "js/html5shiv-212325.js",
+  "js/respond.min.js": "js/respond.min-142a9c.js",
+  "js/wow.min.js": "js/wow.min-289bb4.js",
+  "js/custom-scripts.js": "js/custom-scripts-9ba1c6.js",
+  "js/jquery.isotope.min.js": "js/jquery.isotope.min-4e3ba0.js",
+  "js/bootstrap.min.js": "js/bootstrap.min-5ada7c.js",
+  "js/jquery.prettyphoto.js": "js/jquery.prettyphoto-81e3ee.js",
+  "js/mousescroll.js": "js/mousescroll-ca972c.js",
+  "js/jquery.js": "js/jquery-e0f962.js",
+  "js/jquery.inview.min.js": "js/jquery.inview.min-75f16a.js",
+  "fonts/fontawesome-webfont.svg": "svg/fontawesome-webfont-cd980e.svg",
+  "fonts/glyphicons-halflings-regular.woff": "woff/glyphicons-halflings-regular-22037a.woff",
+  "fonts/glyphicons-halflings-regular.eot": "eot/glyphicons-halflings-regular-f3a9a3.eot",
+  "fonts/glyphicons-halflings-regular.ttf": "ttf/glyphicons-halflings-regular-aafafd.ttf",
+  "fonts/fontawesome-webfont.ttf": "ttf/fontawesome-webfont-6225cc.ttf",
+  "fonts/fontawesome-webfont.woff": "woff/fontawesome-webfont-7d65e0.woff",
+  "fonts/glyphicons-halflings-regular.svg": "svg/glyphicons-halflings-regular-66b1fc.svg",
+  "fonts/fontawesome-webfont.eot": "eot/fontawesome-webfont-018397.eot"
+ }
+}

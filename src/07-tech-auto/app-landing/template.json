@@ -1,0 +1,11 @@
+{
+ "shared": {
+  "css/font-awesome.min.css": "css/font-awesome.min-63a234.css",
+  "js/owl.carousel.min.js": "js/owl.carousel.min-f94751.js",
+  "js/bootstrap.min.js": "js/bootstrap-269083.js",
+  "fonts/fontawesome-webfont.svg": "svg/fontawesome-webfont-28a0cd.svg",
+  "fonts/fontawesome-webfont.ttf": "ttf/fontawesome-webfont-c59792.ttf",
+  "fonts/fontawesome-webfont.woff": "woff/fontawesome-webfont-7f2f3c.woff",
+  "fonts/fontawesome-webfont.eot": "eot/fontawesome-webfont-ad0c05.eot"
+ }
+}

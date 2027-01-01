@@ -1,0 +1,10 @@
+{
+ "shared": {
+  "assets/js/bootstrap.min.js": "js/bootstrap.min-c6a8a0.js",
+  "assets/font-awesome/fonts/fontawesome-webfontd41d.eot": "eot/fontawesome-webfont-761974.eot",
+  "assets/font-awesome/fonts/fontawesome-webfontba72.svg": "svg/fontawesome-webfont-46fcc0.svg",
+  "assets/font-awesome/fonts/fontawesome-webfontba72.eot": "eot/fontawesome-webfont-761974.eot",
+  "assets/font-awesome/fonts/fontawesome-webfontba72.woff": "woff/fontawesome-webfont-04c3bf.woff",
+  "assets/font-awesome/fonts/fontawesome-webfontba72.ttf": "ttf/fontawesome-webfont-7f09c9.ttf"
+ }
+}

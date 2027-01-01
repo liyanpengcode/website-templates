@@ -1,0 +1,15 @@
+{
+ "shared": {
+  "css/bootstrap.min.css": "css/bootstrap-58a360.css",
+  "js/bootstrap.min.js": "js/bootstrap-269083.js",
+  "fonts/glyphicons-halflings-regular.woff": "woff/glyphicons-halflings-regular-22037a.woff",
+  "fonts/glyphicons-halflings-regular.eot": "eot/glyphicons-halflings-regular-f3a9a3.eot",
+  "fonts/glyphicons-halflings-regular.ttf": "ttf/glyphicons-halflings-regular-aafafd.ttf",
+  "fonts/glyphicons-halflings-regular.svg": "svg/glyphicons-halflings-regular-3ef918.svg",
+  "font-awesome-4.1.0/css/font-awesome.min.css": "css/font-awesome.min-63a234.css",
+  "font-awesome-4.1.0/fonts/fontawesome-webfont.svg": "svg/fontawesome-webfont-28a0cd.svg",
+  "font-awesome-4.1.0/fonts/fontawesome-webfont.ttf": "ttf/fontawesome-webfont-c59792.ttf",
+  "font-awesome-4.1.0/fonts/fontawesome-webfont.woff": "woff/fontawesome-webfont-7f2f3c.woff",
+  "font-awesome-4.1.0/fonts/fontawesome-webfont.eot": "eot/fontawesome-webfont-ad0c05.eot"
+ }
+}

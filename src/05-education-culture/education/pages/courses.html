@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Above Multi-purpose Free Bootstrap Responsive Template</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="">
+<meta name="author" content="http://webthemez.com">
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/fancybox/jquery.fancybox.css" rel="stylesheet">
+<link href="css/jcarousel.css" rel="stylesheet">
+<link href="css/flexslider.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<!-- HTML5 shim, for IE6-8 support of HTML5 elements -->
+<!--[if lt IE 9]>
+      <script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+</head>
+<body>
+<div id="wrapper">
+<!--@include header-2 active=2-->
+<section id="inner-headline">
+<div class="container">
+<div class="row">
+<div class="col-lg-12">
+<h2 class="pageTitle">Courses</h2>
+</div>
+</div>
+</div>
+</section>
+<section id="content">
+<div class="container">
+<section class="course">
+<div class="row">
+<div class="col-lg-12">
+<div class=""><h3>Courses We Offer</h3><span class="clear spacer_responsive_hide_mobile" style="height:13px;display:block;"></span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident, doloribus omnis minus temporibus perferendis nesciunt quam repellendus nulla nemo ipsum odit corrupti consequuntur possimus, vero mollitia velit ad consectetur. Alias, laborum excepturi nihil autem nemo numquam, ipsa architecto non, magni consequuntur quam.</div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="textbox">
+<h3>Heading Course</h3>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent vest sit amet, consec ibulum molestie lacus. Aenean nonummy hendrerit mauris. Phasellus porta.</p>
+</div> </div>
+<div class="col-md-4">
+<div class="textbox">
+<h3>Heading Course</h3>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent vest sit amet, consec ibulum molestie lacus. Aenean nonummy hendrerit mauris. Phasellus porta.</p>
+</div> </div>
+<div class="col-md-4">
+<div class="textbox">
+<h3>Heading Course</h3>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent vest sit amet, consec ibulum molestie lacus. Aenean nonummy hendrerit mauris. Phasellus porta.</p>
+</div> </div>
+</div>
+<div class="row">
+<div class="col-md-4">
+<div class="textbox">
+<h3>Heading Course</h3>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent vest sit amet, consec ibulum molestie lacus. Aenean nonummy hendrerit mauris. Phasellus porta.</p>
+</div> </div>
+<div class="col-md-4">
+<div class="textbox">
+<h3>Heading Course</h3>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent vest sit amet, consec ibulum molestie lacus. Aenean nonummy hendrerit mauris. Phasellus porta.</p>
+</div> </div>
+<div class="col-md-4">
+<div class="textbox">
+<h3>Heading Course</h3>
+<p>Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Praesent vest sit amet, consec ibulum molestie lacus. Aenean nonummy hendrerit mauris. Phasellus porta.</p>
+</div> </div>
+</div>
+</section> <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident, doloribus omnis minus temporibus perferendis nesciunt quam repellendus nulla nemo ipsum odit corrupti consequuntur possimus</p> 
+<div class="row service-v1 margin-bottom-40">
+<div class="col-md-4 md-margin-bottom-40">
+<img class="img-responsive" src="img/service1.jpg" alt="">
+<h3>Web Development</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident, doloribus omnis minus temporibus perferendis nesciunt quam repellendus nulla nemo ipsum odit corrupti consequuntur possimus</p>
+</div>
+<div class="col-md-4">
+<img class="img-responsive" src="img/service2.jpg" alt="">
+<h3>Mobile Development</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident, doloribus omnis minus temporibus perferendis nesciunt quam repellendus nulla nemo ipsum odit corrupti consequuntur possimus</p>
+</div>
+<div class="col-md-4 md-margin-bottom-40">
+<img class="img-responsive" src="img/service3.jpg" alt="">
+<h3>Responsive Design</h3>
+<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident, doloribus omnis minus temporibus perferendis nesciunt quam repellendus nulla nemo ipsum odit corrupti consequuntur possimus</p>
+</div>
+</div>
+</div>
+</section>
+<!--@include footer-->
+</div>
+<a href="#" class="scrollup"><i class="fa fa-angle-up active"></i></a>
+<script src="js/jquery.js"></script>
+<script src="js/jquery.easing.1.3.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery.fancybox.pack.js"></script>
+<script src="js/jquery.fancybox-media.js"></script>
+<script src="js/portfolio/jquery.quicksand.js"></script>
+<script src="js/portfolio/setting.js"></script>
+<script src="js/jquery.flexslider.js"></script>
+<script src="js/animate.js"></script>
+<script src="js/custom.js"></script>
+<script>
+// API Configuration
+const API_BASE_URL = 'http://localhost:3000/api';
+
+// Load courses data
+async function loadCourses() {
+    try {
+        const response = await fetch(`${API_BASE_URL}/courses`);
+        const result = await response.json();
+        
+        if (result.success && result.data.length > 0) {
+            updateCourses(result.data);
+        }
+    } catch (error) {
+        console.error('Error loading courses:', error);
+    }
+}
+
+// Update courses HTML
+function updateCourses(courses) {
+    const coursesContainer = document.querySelector('.course .row:last-child');
+    if (coursesContainer) {
+        const courseCards = courses.map(course => `
+            <div class="col-md-4">
+                <div class="textbox">
+                    <h3>${course.title}</h3>
+                    <p>${course.description}</p>
+                    <div class="course-details">
+                        <div class="course-meta">
+                            <span class="category"><i class="fa fa-tag"></i> ${course.category}</span>
+                            <span class="duration"><i class="fa fa-clock-o"></i> ${course.duration}</span>
+                            ${course.price ? `<span class="price"><i class="fa fa-dollar"></i> $${course.price}</span>` : ''}
+                        </div>
+                        <div class="course-info">
+                            <span class="instructor"><i class="fa fa-user"></i> ${course.instructor}</span>
+                            <span class="level"><i class="fa fa-signal"></i> ${course.level}</span>
+                        </div>
+                        ${course.isFeatured ? '<div class="featured-badge">Featured</div>' : ''}
+                    </div>
+                </div>
+            </div>
+        `).join('');
+        
+        coursesContainer.innerHTML = courseCards;
+    }
+}
+
+// Load services data (if needed)
+async function loadServices() {
+    try {
+        const response = await fetch(`${API_BASE_URL}/courses?category=Web Development`);
+        const result = await response.json();
+        
+        if (result.success && result.data.length > 0) {
+            updateServices(result.data);
+        }
+    } catch (error) {
+        console.error('Error loading services:', error);
+    }
+}
+
+// Update services HTML
+function updateServices(services) {
+    const servicesContainer = document.querySelector('.service-v1');
+    if (servicesContainer && services.length > 0) {
+        const serviceCards = services.slice(0, 3).map((service, index) => `
+            <div class="col-md-4 ${index === 2 ? 'md-margin-bottom-40' : ''}">
+                <img class="img-responsive" src="/img/service${index + 1}.jpg" alt="${service.title}">   
+                <h3>${service.title}</h3>
+                <p>${service.description}</p>
+            </div>
+        `).join('');
+        
+        servicesContainer.innerHTML = serviceCards;
+    }
+}
+
+// Load all data when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    loadCourses();
+    loadServices();
+});
+</script>
+</body>
+</html>

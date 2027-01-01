@@ -1,0 +1,19 @@
+{
+ "shared": {
+  "assets/css/bootstrap.min.css": "css/bootstrap.min-cde1a9.css",
+  "assets/css/font-awesome.min.css": "css/font-awesome.min-c068cd.css",
+  "assets/js/jquery.cslider.js": "js/jquery.cslider-119ca2.js",
+  "assets/js/html5shiv.js": "js/html5shiv-212325.js",
+  "assets/js/jquery.fancybox.pack.js": "js/jquery.fancybox.pack-a314fb.js",
+  "assets/js/respond.min.js": "js/respond.min-142a9c.js",
+  "assets/js/jquery.min.js": "js/jquery-1.11.0.min-b66ed7.js",
+  "assets/js/jquery.fancybox-media.js": "js/jquery.fancybox-media-a1a07d.js",
+  "assets/js/jquery.isotope.js": "js/jquery.isotope-286af2.js",
+  "assets/js/modernizr-latest.js": "js/modernizr-latest-a12bf6.js",
+  "assets/fonts/fontawesome-webfont.svg": "svg/fontawesome-webfont-46fcc0.svg",
+  "assets/fonts/fontawesome-webfont.ttf": "ttf/fontawesome-webfont-7f09c9.ttf",
+  "assets/fonts/fontawesome-webfont.woff": "woff/fontawesome-webfont-04c3bf.woff",
+  "assets/fonts/fontawesome-webfont.eot": "eot/fontawesome-webfont-761974.eot",
+  "assets/css/fancybox/jquery.fancybox.css": "css/jquery.fancybox-859356.css"
+ }
+}

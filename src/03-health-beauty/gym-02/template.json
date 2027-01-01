@@ -1,0 +1,31 @@
+{
+ "shared": {
+  "css/animations.css": "css/animations-a29dac.css",
+  "css/animate.css": "css/animate-dda984.css",
+  "plugins/jquery.appear.js": "js/jquery.appear-990aaf.js",
+  "plugins/jquery.backstretch.min.js": "js/jquery.backstretch.min-8bfed4.js",
+  "plugins/jquery.min.js": "js/jquery.min-d6c1f4.js",
+  "plugins/modernizr.js": "js/modernizr-703fda.js",
+  "plugins/jquery.js": "js/jquery-73e5d0.js",
+  "js/custom.js": "js/custom-4f7eae.js",
+  "fonts/font-awesome/css/font-awesome.css": "css/font-awesome-6df51e.css",
+  "fonts/font-awesome/css/font-awesome.min.css": "css/font-awesome.min-b71d1c.css",
+  "fonts/font-awesome/fonts/fontawesome-webfont.svg": "svg/fontawesome-webfont-cd980e.svg",
+  "fonts/font-awesome/fonts/fontawesome-webfont.ttf": "ttf/fontawesome-webfont-6225cc.ttf",
+  "fonts/font-awesome/fonts/fontawesome-webfont.woff": "woff/fontawesome-webfont-7d65e0.woff",
+  "fonts/font-awesome/fonts/fontawesome-webfont.eot": "eot/fontawesome-webfont-018397.eot",
+  "plugins/isotope/isotope.pkgd.min.js": "js/isotope.pkgd.min-843a4b.js",
+  "plugins/isotope/isotope.pkgd.js": "js/isotope.pkgd-4e3562.js",
+  "bootstrap/css/bootstrap.min.css": "css/bootstrap.min-35e0b4.css",
+  "bootstrap/css/bootstrap.css": "css/bootstrap-ebda3d.css",
+  "bootstrap/css/bootstrap-theme.css": "css/bootstrap-theme-537c9e.css",
+  "bootstrap/css/bootstrap-theme.min.css": "css/bootstrap-theme.min-02ec63.css",
+  "bootstrap/js/npm.js": "js/npm-e2b759.js",
+  "bootstrap/js/bootstrap.js": "js/bootstrap-1dadc5.js",
+  "bootstrap/js/bootstrap.min.js": "js/bootstrap.min-dfb841.js",
+  "bootstrap/fonts/glyphicons-halflings-regular.woff": "woff/glyphicons-halflings-regular-22037a.woff",
+  "bootstrap/fonts/glyphicons-halflings-regular.eot": "eot/glyphicons-halflings-regular-f3a9a3.eot",
+  "bootstrap/fonts/glyphicons-halflings-regular.ttf": "ttf/glyphicons-halflings-regular-aafafd.ttf",
+  "bootstrap/fonts/glyphicons-halflings-regular.svg": "svg/glyphicons-halflings-regular-66b1fc.svg"
+ }
+}
