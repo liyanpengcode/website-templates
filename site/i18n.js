@@ -4,8 +4,8 @@ const index = new Map();
 rows.forEach((r) => r.forEach((w) => index.set(w.toLowerCase(), r)));
 const col = { en: 0, zh: 1, es: 2 };
 const original = new WeakMap();
-let lang = '';
-try { lang = localStorage.getItem('lang') || ''; } catch {}
+let lang = 'en';
+try { lang = localStorage.getItem('lang') || 'en'; } catch {}
 function tr(s) {
   const count = s.match(/^共 (\d+) 个模板，点击卡片预览$/);
   if (count) return { en: `${count[1]} templates, click to preview`, es: `${count[1]} plantillas, haz clic para verlas`, zh: s }[lang];
@@ -23,7 +23,8 @@ function apply() {
     if (n.parentElement.closest('script,style,#lang')) continue;
     if (!original.has(n)) original.set(n, n.nodeValue);
     const text = original.get(n);
-    const next = lang ? text.replace(text.trim(), () => tr(text.trim())) : text;
+    const keep = lang === 'en' && !/[\u4e00-\u9fff]/.test(text);
+    const next = keep ? text : text.replace(text.trim(), () => tr(text.trim()));
     if (n.nodeValue !== next) n.nodeValue = next;
   }
 }
@@ -31,7 +32,7 @@ const box = document.createElement('select');
 box.id = 'lang';
 box.setAttribute('aria-label', 'Language');
 box.style.cssText = 'position:fixed;right:12px;bottom:12px;z-index:99999;padding:6px;border-radius:8px;background:#fff;color:#111';
-for (const [v, t] of [['', '原文 / Original'], ['en', 'English'], ['es', 'Español'], ['zh', '中文']]) box.add(new Option(t, v));
+for (const [v, t] of [['en', 'English'], ['zh', '中文'], ['es', 'Español']]) box.add(new Option(t, v));
 box.value = lang;
 box.onchange = () => { lang = box.value; try { localStorage.setItem('lang', lang); } catch {} apply(); };
 document.body.append(box);
