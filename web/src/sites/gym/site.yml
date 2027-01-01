@@ -1,0 +1,12 @@
+color: "#d7262f"
+sections: [hero, about, services, menu, pricing, team, gallery, contact]
+email: hello@example.com
+phone: "+1 000 000 0000"
+address: "Monument Circle, Indianapolis, IN"
+slides: [gym-hero.jpg, gym-hero2.jpg]
+dishes: [{image: gym-g4.jpg, price: "$15"}, {image: gym-g5.jpg, price: "$18"}, {image: gym-g6.jpg, price: "$20"}]
+plans: ["$29", "$49", "$79"]
+team: [gym-team1.jpg, gym-team2.jpg]
+gallery: [gym-g1.jpg, gym-g2.jpg, gym-g3.jpg, gym-g4.jpg, gym-g5.jpg, gym-g6.jpg]
+social: {facebook: "https://facebook.com/", instagram: "https://instagram.com/", youtube: "https://youtube.com/"}
+wechat: "your_wechat_id"

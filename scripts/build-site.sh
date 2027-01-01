@@ -19,3 +19,6 @@ PYI
 
 (cd web && npm install && npx astro build --base /website-templates/restaurant)
 cp -R web/dist _site/restaurant
+
+(cd web && SITE=gym npx astro build --base /website-templates/gym --outDir dist-gym)
+cp -R web/dist-gym _site/gym

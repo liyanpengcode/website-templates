@@ -1,0 +1,12 @@
+name: Tu Gimnasio
+description: Entrenamiento de fuerza y forma física para todos los niveles.
+nav: {about: Nosotros, services: Servicios, menu: Clases, pricing: Precios, team: Entrenadores, gallery: Galería, contact: Contacto}
+hero: {title: Más fuerte cada día, text: Entrenadores para todos los niveles., button: Ver clases}
+about: {title: Sobre nosotros, text: "Un gimnasio de barrio con entrenadores que te ayudan a entrenar seguro y ser constante.", hours: "Abierto todos los días, 06:00–22:00"}
+services: {title: Qué ofrecemos, items: [{title: Fuerza, text: Peso libre y máquinas.}, {title: Cardio, text: "Bicicletas, remos y cintas."}, {title: Entrenamiento personal, text: Atención individual.}]}
+menu: {title: Clases populares, items: [{title: Entrenamiento funcional, text: Cuerpo completo en grupos pequeños.}, {title: Boxeo, text: Técnica y acondicionamiento.}, {title: Yoga, text: Movilidad y recuperación.}]}
+pricing: {title: Membresías, items: [{title: Básica, text: Acceso al gimnasio al mes}, {title: Plus, text: Gimnasio y clases al mes}, {title: Premium, text: Clases y entrenador personal al mes}]}
+team: {title: Nuestros entrenadores, items: [{title: Entrenador de fuerza, text: Técnica y planificación.}, {title: Monitor de clases, text: Dirige las sesiones en grupo.}]}
+gallery: {title: Galería, alt: Foto de nuestro gimnasio}
+contact: {title: Reserva una clase de prueba, name: Tu nombre, message: "Fecha, hora y objetivo", send: Enviar por correo, note: Se abrirá tu aplicación de correo.}
+ui: {map: Cómo llegar, prev: Anterior, next: Siguiente, close: Cerrar}

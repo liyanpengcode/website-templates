@@ -1,4 +1,8 @@
 ---
-const { t } = Astro.props;
+import { img } from '../content.js';
+const { t, site } = Astro.props;
 ---
-<section id="about" class="text-center"><div class="container" style="max-width:720px"><h2>{t.about.title}</h2><p class="lead">{t.about.text}</p><p class="text-secondary">{t.about.hours}</p></div></section>
+<section id="about"><div class="container"><div class="row gy-4 gx-lg-5 align-items-center">
+  <div class="col-lg-6"><img class="photo" src={img(site.gallery[0])} alt={t.gallery.alt} loading="lazy" /></div>
+  <div class="col-lg-6"><h2>{t.about.title}</h2><p class="lead">{t.about.text}</p><p class="serif fs-5">{t.about.hours}</p></div>
+</div></div></section>

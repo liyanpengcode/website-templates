@@ -2,9 +2,10 @@
 import { img } from '../content.js';
 const { t, site } = Astro.props;
 ---
-<section id="menu" class="bg-light"><div class="container"><h2 class="text-center mb-4">{t.menu.title}</h2>
-  <div class="row g-4">{site.dishes.map((d, i) => (
-    <div class="col-md-4"><div class="card h-100 border-0 shadow-sm"><img class="card-img-top" src={img(d.image)} alt={t.menu.items[i].title} loading="lazy" />
-      <div class="card-body"><h3 class="h5 d-flex justify-content-between">{t.menu.items[i].title}<span>{d.price}</span></h3><p class="mb-0">{t.menu.items[i].text}</p></div></div></div>
-  ))}</div>
+<section id="menu" class="bg-light"><div class="container" style="max-width:760px"><h2 class="text-center mb-5">{t.menu.title}</h2>
+  {site.dishes.map((d, i) => (
+    <div class="dish mb-4"><img src={img(d.image)} alt={t.menu.items[i].title} loading="lazy" />
+      <div class="flex-grow-1"><h3 class="h5 leader serif"><span>{t.menu.items[i].title}</span><span></span><span>{d.price}</span></h3><p class="mb-0">{t.menu.items[i].text}</p></div>
+    </div>
+  ))}
 </div></section>

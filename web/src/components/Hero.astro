@@ -2,10 +2,14 @@
 import { img } from '../content.js';
 const { t, site } = Astro.props;
 ---
-<div id="top" class="carousel slide" data-bs-ride="carousel">
+<div id="top" class="carousel slide carousel-fade" data-bs-ride="carousel">
   <div class="carousel-inner">{site.slides.map((s, i) => (
-    <div class:list={['carousel-item', { active: i === 0 }]}><div class="text-white text-center d-flex align-items-center justify-content-center px-5" style={`min-height:70vh;background:linear-gradient(#0008,#0008),url(${img(s)}) center/cover`}>
-      <div><h1 class="display-4 fw-bold">{t.hero.title}</h1><p class="lead">{t.hero.text}</p><a class="btn btn-brand btn-lg" href="#menu">{t.hero.button}</a></div></div></div>
+    <div class:list={['carousel-item', { active: i === 0 }]}>
+      <div class="hero" style={`background:linear-gradient(#0002,#000b),url(${img(s)}) center/cover`}>
+        <div class="container"><h1>{t.hero.title}</h1><p class="lead">{t.hero.text}</p>
+          <a class="btn btn-brand btn-lg me-2" href="#contact">{t.contact.title}</a>
+          <a class="btn btn-outline-light btn-lg rounded-pill" href="#menu">{t.hero.button}</a></div>
+      </div>
+    </div>
   ))}</div>
-  {['prev', 'next'].map((d) => <button class={`carousel-control-${d}`} type="button" data-bs-target="#top" data-bs-slide={d} aria-label={t.ui[d]}><span class={`carousel-control-${d}-icon`} /></button>)}
 </div>

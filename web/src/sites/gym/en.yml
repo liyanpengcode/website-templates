@@ -1,0 +1,12 @@
+name: Your Gym
+description: Strength and fitness training for every level.
+nav: {about: About, services: Services, menu: Classes, pricing: Prices, team: Coaches, gallery: Gallery, contact: Contact}
+hero: {title: "Stronger every day", text: Coaching for every level., button: See classes}
+about: {title: About us, text: "A friendly local gym with coaches who help you train safely and stick with it.", hours: "Open daily, 06:00–22:00"}
+services: {title: What we offer, items: [{title: Strength, text: Free weights and machines.}, {title: Cardio, text: Bikes, rowers and treadmills.}, {title: Personal training, text: One-to-one coaching.}]}
+menu: {title: Popular classes, items: [{title: Functional training, text: Full-body work in small groups.}, {title: Boxing, text: Technique and conditioning.}, {title: Yoga, text: Mobility and recovery.}]}
+pricing: {title: Memberships, items: [{title: Basic, text: Gym access per month}, {title: Plus, text: Gym and group classes per month}, {title: Premium, text: Classes and personal training per month}]}
+team: {title: Our coaches, items: [{title: Strength coach, text: Technique and programming.}, {title: Class coach, text: Leads group sessions.}]}
+gallery: {title: Gallery, alt: Photo from our gym}
+contact: {title: Book a free trial, name: Your name, message: "Preferred date, time and goal", send: Send by email, note: This opens your email app.}
+ui: {map: Find us, prev: Previous, next: Next, close: Close}

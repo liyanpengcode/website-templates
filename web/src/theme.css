@@ -1,0 +1,24 @@
+:root { --ink: #241c17; --cream: #faf5ec; }
+body { background: var(--cream); color: var(--ink); }
+h1, h2, .navbar-brand, .serif { font-family: 'Playfair Display', 'Songti SC', 'Noto Serif CJK SC', serif; }
+h2 { font-size: clamp(2rem, 4vw, 3rem); }
+section { padding: 6rem 0; }
+.navbar.bg-white { background: var(--cream) !important; }
+.bg-light { background: #f1e8da !important; }
+.btn-brand { border-radius: 99px; padding-inline: 1.75rem; }
+.card { background: #fffdf9; border-radius: 1rem; overflow: hidden; }
+.hero { min-height: 88vh; display: flex; align-items: flex-end; padding: 0 0 5rem; color: #fff; }
+.hero h1 { font-size: clamp(2.8rem, 8vw, 6rem); max-width: 12ch; }
+.photo { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 1rem; }
+.dish { display: flex; gap: 1.25rem; align-items: center; }
+.dish img { width: 120px; height: 120px; object-fit: cover; border-radius: 50%; flex: none; }
+.leader { display: flex; align-items: baseline; gap: .5rem; }
+.leader span:nth-child(2) { flex: 1; border-bottom: 2px dotted #b9a892; }
+.bar { display: none; }
+@media (max-width: 767px) {
+  body { padding-bottom: 4.5rem; }
+  section { padding: 4rem 0; }
+  .bar { display: flex; position: fixed; inset: auto 0 0; z-index: 1040; gap: .5rem; background: var(--cream); box-shadow: 0 -2px 12px #0002;
+         padding: .6rem .6rem calc(.6rem + env(safe-area-inset-bottom)); }
+  .bar a { flex: 1; }
+}

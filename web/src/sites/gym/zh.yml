@@ -1,0 +1,12 @@
+name: 您的健身房
+description: 适合各种基础的力量与体能训练。
+nav: {about: 关于我们, services: 服务, menu: 课程, pricing: 价格, team: 教练, gallery: 图库, contact: 联系我们}
+hero: {title: 每天更强一点, text: 各种基础都有教练指导。, button: 查看课程}
+about: {title: 关于我们, text: "一家亲切的社区健身房，教练帮助您安全训练、长期坚持。", hours: "每天营业，06:00–22:00"}
+services: {title: 我们提供, items: [{title: 力量训练, text: 自由重量与固定器械。}, {title: 有氧训练, text: 单车、划船机和跑步机。}, {title: 私人教练, text: 一对一指导。}]}
+menu: {title: 热门课程, items: [{title: 功能性训练, text: 小班全身训练。}, {title: 拳击, text: 技术与体能。}, {title: 瑜伽, text: 提升柔韧与恢复。}]}
+pricing: {title: 会员套餐, items: [{title: 基础卡, text: 每月器械区使用}, {title: 进阶卡, text: 每月器械区和团课}, {title: 尊享卡, text: 每月团课和私教}]}
+team: {title: 教练团队, items: [{title: 力量教练, text: 动作指导与计划制定。}, {title: 团课教练, text: 带领团体课程。}]}
+gallery: {title: 图库, alt: 健身房实拍}
+contact: {title: 预约免费体验, name: 您的姓名, message: 期望日期、时间和训练目标, send: 通过邮件发送, note: 将打开您的邮件应用。}
+ui: {map: 到店路线, prev: 上一张, next: 下一张, close: 关闭}

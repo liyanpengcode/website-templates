@@ -12,8 +12,8 @@ import { langs, load } from '../../content.js';
 
 export const getStaticPaths = () => Object.keys(langs).map((lang) => ({ params: { lang } }));
 const { lang } = Astro.params;
-const site = load('restaurant', 'site');
-const t = load('restaurant', lang);
+const site = load(process.env.SITE || 'restaurant', 'site');
+const t = load(process.env.SITE || 'restaurant', lang);
 const parts = { hero: Hero, about: About, menu: Menu, gallery: Gallery, contact: Contact };
 ---
 <Base lang={lang} t={t} color={site.color}>

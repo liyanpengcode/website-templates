@@ -1,11 +1,13 @@
 ---
 import 'bootstrap/dist/css/bootstrap.min.css';
+import '@fontsource/playfair-display/700.css';
+import '../theme.css';
 const { lang, t, color } = Astro.props;
 ---
 <!doctype html>
 <html lang={lang}>
 <head>
-  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{t.name}</title><meta name="description" content={t.description} />
 </head>
 <body style={`--brand:${color}`}>

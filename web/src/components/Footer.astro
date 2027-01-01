@@ -2,7 +2,13 @@
 import 'bootstrap-icons/font/bootstrap-icons.css';
 const { lang, t, site } = Astro.props;
 const wechat = { en: 'WeChat', zh: '微信', es: 'WeChat' }[lang];
+const bar = { en: ['Book', 'Call', 'Directions'], zh: ['订座', '电话', '导航'], es: ['Reservar', 'Llamar', 'Cómo llegar'] }[lang];
 ---
+<div class="bar">
+  <a class="btn btn-brand" href="#contact">{bar[0]}</a>
+  <a class="btn btn-outline-dark rounded-pill" href={`tel:${site.phone.replaceAll(' ', '')}`}>{bar[1]}</a>
+  <a class="btn btn-outline-dark rounded-pill" href={`https://maps.google.com/maps?q=${encodeURIComponent(site.address)}`} target="_blank" rel="noopener noreferrer">{bar[2]}</a>
+</div>
 <footer class="py-4 text-center text-secondary">
   <div class="d-flex justify-content-center flex-wrap gap-3 fs-4 mb-2">
     {Object.entries(site.social ?? {}).filter(([, url]) => url).map(([name, url]) => (
