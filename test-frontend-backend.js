@@ -160,11 +160,11 @@ async function runTests() {
     log('\n🌐 Testing Frontend Pages\n', 'cyan');
 
     const frontendPages = [
-        '/above-educational-bootstrap-responsive-template/',
-        '/above-educational-bootstrap-responsive-template/index.html',
-        '/above-educational-bootstrap-responsive-template/courses.html',
-        '/above-educational-bootstrap-responsive-template/portfolio.html',
-        '/above-educational-bootstrap-responsive-template/contact.html'
+        '/g1-astro/dist/education/',
+        '/g1-astro/dist/education/index.html',
+        '/g1-astro/dist/education/courses.html',
+        '/g1-astro/dist/education/portfolio.html',
+        '/g1-astro/dist/education/contact.html'
     ];
 
     for (const page of frontendPages) {
@@ -221,7 +221,7 @@ async function runTests() {
     log('4. Test the contact form submission');
     
     log('\n🔗 Quick Links:', 'bright');
-    log(`Frontend: ${FRONTEND_BASE_URL}/above-educational-bootstrap-responsive-template/`);
+    log(`Frontend: ${FRONTEND_BASE_URL}/g1-astro/dist/education/`);
     log(`Backend API: ${API_BASE_URL}/health`);
     log(`API Documentation: See FRONTEND_TESTING_GUIDE.md`);
 }

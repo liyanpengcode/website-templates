@@ -101,7 +101,7 @@ fi
 
 # Check frontend files
 print_status "Checking frontend files..."
-FRONTEND_DIR="$SCRIPT_DIR/above-educational-bootstrap-responsive-template"
+FRONTEND_DIR="$SCRIPT_DIR/g1-astro/dist/education"
 if [ -d "$FRONTEND_DIR" ]; then
     print_success "Frontend directory exists"
     
@@ -199,7 +199,7 @@ elif ! curl -s http://localhost:3000/api/health > /dev/null 2>&1; then
 else
     echo "   1. ✅ System is ready!"
     echo "   2. 🚀 Open frontend in a web server (e.g., Live Server in VS Code)"
-    echo "   3. 🌐 Visit: http://localhost:8000/above-educational-bootstrap-responsive-template/"
+    echo "   3. 🌐 Visit: http://localhost:8000/g1-astro/dist/education/"
 fi
 
 echo ""

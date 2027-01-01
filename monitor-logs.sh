@@ -118,7 +118,7 @@ echo "🔧 Restart MongoDB: brew services restart mongodb-community"
 
 echo ""
 print_status "System URLs:"
-echo "🌐 Frontend: http://localhost:8000/above-educational-bootstrap-responsive-template/"
+echo "🌐 Frontend: http://localhost:8000/g1-astro/dist/education/"
 echo "🔧 Backend API: http://localhost:3000/api/health"
 echo "📊 Admin: Check terminal logs for detailed information"
 
