@@ -1,0 +1,142 @@
+{
+ "group": "g7",
+ "source": "delite-music-html5-bootstrap-responsive-web-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en-gb",
+    "class": "no-js"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "g7-head-v1",
+    "values": {
+     "title_text_1": "Delite Music HTML5 Bootstrap Responsive web template-WebThemez"
+    }
+   },
+   "sections": [
+    {
+     "template": "g7-header-v2",
+     "values": {}
+    },
+    {
+     "template": "g7-_top-v1",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v9",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v10",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v11",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v12",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v13",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v5",
+     "values": {
+      "h2_text_1": "Our Plans",
+      "div_class_1": "col-lg-3 col-md-3 col-xs-12",
+      "div_class_2": "col-lg-3 col-md-3 col-xs-12",
+      "div_class_3": "col-lg-3 col-md-3 col-xs-12",
+      "div_class_4": "col-lg-3 col-md-3 col-xs-12"
+     }
+    },
+    {
+     "template": "g7-section-v14",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v7",
+     "values": {}
+    },
+    {
+     "template": "g7-footer-v1",
+     "values": {}
+    },
+    {
+     "template": "g7-section-v8",
+     "values": {
+      "div_text_1": " Copyright 2014 | All Rights Reserved -- Template by ",
+      "a_text_1": "WebThemez.com"
+     }
+    },
+    {
+     "template": "g7-a-v1",
+     "values": {}
+    },
+    {
+     "template": "g7-script-v1",
+     "values": {
+      "script_src_1": "js/modernizr-latest.js"
+     }
+    },
+    {
+     "template": "g7-script-v2",
+     "values": {
+      "script_src_1": "js/jquery-1.8.2.min.js"
+     }
+    },
+    {
+     "template": "g7-script-v2",
+     "values": {
+      "script_src_1": "js/bootstrap.min.js"
+     }
+    },
+    {
+     "template": "g7-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.isotope.min.js"
+     }
+    },
+    {
+     "template": "g7-script-v2",
+     "values": {
+      "script_src_1": "js/fancybox/jquery.fancybox.pack.js"
+     }
+    },
+    {
+     "template": "g7-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.nav.js"
+     }
+    },
+    {
+     "template": "g7-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.fittext.js"
+     }
+    },
+    {
+     "template": "g7-script-v1",
+     "values": {
+      "script_src_1": "js/waypoints.js"
+     }
+    },
+    {
+     "template": "g7-script-v2",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "g7-script-v1",
+     "values": {
+      "script_src_1": "js/owl-carousel/owl.carousel.js"
+     }
+    }
+   ]
+  }
+ }
+}

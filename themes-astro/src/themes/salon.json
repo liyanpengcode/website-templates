@@ -1,0 +1,131 @@
+{
+ "group": "g3",
+ "source": "beauty-salon-bootstrap-html5-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {},
+   "bodyAttrs": {},
+   "head": {
+    "template": "g3-head-v1",
+    "values": {
+     "title_text_1": "Beauty Salon Bootstrap HTML5 Template | Webthemez"
+    }
+   },
+   "sections": [
+    {
+     "template": "g3-carousel-v1",
+     "values": {
+      "h2_text_1": "BEAUTY ",
+      "h2_text_2": "SPA",
+      "h2_text_3": "HAIR STYLE"
+     }
+    },
+    {
+     "template": "g3-header-v1",
+     "values": {
+      "a_text_1": "Our Services\t",
+      "a_text_2": "Gallery",
+      "a_text_3": "Testimonial"
+     }
+    },
+    {
+     "template": "g3-section-v1",
+     "values": {
+      "h2_text_1": "About Us",
+      "h3_text_1": "Trending Styles"
+     }
+    },
+    {
+     "template": "g3-section-v2",
+     "values": {
+      "h2_text_1": "Our Services",
+      "i_class_1": "fa fa-tree",
+      "h3_text_1": "Photography",
+      "i_class_2": "fa fa-crosshairs",
+      "h3_text_2": "Editing Skills",
+      "i_class_3": "fa fa-building-o",
+      "h3_text_3": "Lighting",
+      "i_class_4": "fa fa-twitter",
+      "h3_text_4": "Dimensions"
+     }
+    },
+    {
+     "template": "g3-section-v3",
+     "values": {
+      "h2_text_1": "Gallery",
+      "h5_text_1": "Hair Style",
+      "h5_text_2": "Beauty",
+      "h5_text_3": "Make Over",
+      "h5_text_4": "Nature SPA"
+     }
+    },
+    {
+     "template": "g3-section-v5",
+     "values": {}
+    },
+    {
+     "template": "g3-footer-v1",
+     "values": {
+      "h4_text_1": "UNIQUE Infoway",
+      "p_text_1": "104, Some street, NewYork, USA",
+      "span_text_1": "Copyright © reserved,    Template by "
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/jquery-1.11.0.min.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/bootstrap.min.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/jquery-scrolltofixed.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.nav.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.easing.1.3.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.isotope.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/fancybox/jquery.fancybox.pack.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/wow.js"
+     }
+    },
+    {
+     "template": "g3-script-v1",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  }
+ }
+}

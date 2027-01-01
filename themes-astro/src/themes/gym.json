@@ -1,0 +1,136 @@
+{
+ "group": "g6",
+ "source": "fit-healthy-fitness-and-gym-html5-bootstrap-theme",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {
+    "class": "no-trans"
+   },
+   "head": {
+    "template": "g6-head-v1",
+    "values": {
+     "title_text_1": "Fit Healthy fitness HTML5 Bootstrap Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "g6-div-v1",
+     "values": {}
+    },
+    {
+     "template": "g6-header-v2",
+     "values": {
+      "b_text_1": "FIT",
+      "a_text_1": " Healthy",
+      "a_text_2": "Gallery"
+     }
+    },
+    {
+     "template": "g6-banner-v2",
+     "values": {
+      "h1_text_1": "Get FIT for LIFE Not for others..",
+      "button_text_1": "PRICING"
+     }
+    },
+    {
+     "template": "g6-section-v1",
+     "values": {
+      "strong_text_1": "OUR",
+      "span_text_1": "WORLD",
+      "h2_text_1": " class service centre"
+     }
+    },
+    {
+     "template": "g6-section-v7",
+     "values": {
+      "i_class_1": "fa fa-cloud",
+      "h4_text_1": "Aerobics",
+      "i_class_2": "fa fa fa-heart",
+      "h4_text_2": "Cardio",
+      "h4_text_3": "GYM",
+      "h4_text_4": "SPA",
+      "h4_text_5": "Energy Food"
+     }
+    },
+    {
+     "template": "g6-section-v8",
+     "values": {}
+    },
+    {
+     "template": "g6-div-v2",
+     "values": {
+      "h1_text_1": "Gallery"
+     }
+    },
+    {
+     "template": "g6-section-v9",
+     "values": {
+      "h1_text_1": "Our Photo gallery",
+      "a_text_1": "Aerobics",
+      "a_text_2": "Healthy",
+      "a_text_3": "Energy"
+     }
+    },
+    {
+     "template": "g6-section-v5",
+     "values": {
+      "h2_text_1": "Testimonials"
+     }
+    },
+    {
+     "template": "g6-section-v6",
+     "values": {}
+    },
+    {
+     "template": "g6-footer-v2",
+     "values": {}
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "plugins/jquery.min.js"
+     }
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "bootstrap/js/bootstrap.min.js"
+     }
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "plugins/modernizr.js"
+     }
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "plugins/isotope/isotope.pkgd.min.js"
+     }
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "plugins/jquery.backstretch.min.js"
+     }
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "plugins/jquery.appear.js"
+     }
+    },
+    {
+     "template": "g6-script-v1",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  }
+ }
+}

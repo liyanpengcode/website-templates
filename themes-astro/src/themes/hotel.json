@@ -1,0 +1,172 @@
+{
+ "group": "g8",
+ "source": "golden-hotel-free-html5-bootstrap-web-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {
+    "id": "home"
+   },
+   "head": {
+    "template": "g8-head-v1",
+    "values": {
+     "title_text_1": "Golden-Hotel-Free-HTML5-Bootstrap-Web-Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "g8-header-v1",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v11",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v2",
+     "values": {
+      "h4_text_1": "Restaurant &amp; Bar",
+      "h4_text_2": "Luxurious Rooms",
+      "h4_text_3": "Banquet ",
+      "h4_text_4": "Wi-Fi Internet",
+      "h4_text_5": "24/7 Service",
+      "h4_text_6": "Room Service"
+     }
+    },
+    {
+     "template": "g8-section-v3",
+     "values": {
+      "h2_text_1": "About Us",
+      "img_src_1": "images/about.jpg",
+      "h3_text_1": "Our Hotel",
+      "li_text_1": "Room Service",
+      "li_text_2": "Direct Dailing Facility",
+      "li_text_3": "Laundry Service",
+      "li_text_4": "Travel Assistance",
+      "li_text_5": "Bar &amp; Restaurant"
+     }
+    },
+    {
+     "template": "g8-section-v4",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v5",
+     "values": {
+      "span_text_1": "President",
+      "span_text_2": "Sr. Manager",
+      "span_text_3": "Manager"
+     }
+    },
+    {
+     "template": "g8-section-v6",
+     "values": {
+      "h2_text_1": "What our clients says"
+     }
+    },
+    {
+     "template": "g8-section-v12",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v8",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v9",
+     "values": {
+      "h2_text_1": "Hotel Report",
+      "strong_text_1": "Customers",
+      "strong_text_2": "Rooms",
+      "strong_text_3": "Dishes",
+      "strong_text_4": "Parties"
+     }
+    },
+    {
+     "template": "g8-section-v10",
+     "values": {
+      "strong_text_1": "Amazing Hotel, Inc."
+     }
+    },
+    {
+     "template": "g8-footer-v1",
+     "values": {}
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/bootstrap.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/mousescroll.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/smoothscroll.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.prettyPhoto.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.isotope.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.inview.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/wow.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.ba-cond.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.slitslider.js"
+     }
+    },
+    {
+     "template": "g8-script-v2",
+     "values": {
+      "script_src_1": "js/slitslider-custom.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/custom-scripts.js"
+     }
+    }
+   ]
+  }
+ }
+}

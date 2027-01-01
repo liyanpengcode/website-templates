@@ -1,0 +1,172 @@
+{
+ "group": "g8",
+ "source": "enlive-corporate-free-html5-bootstrap-web-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {
+    "id": "home"
+   },
+   "head": {
+    "template": "g8-head-v1",
+    "values": {
+     "title_text_1": "Enlive-Corporate-Free-HTML5-Bootstrap-Web-Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "g8-header-v1",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v1",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v2",
+     "values": {
+      "h4_text_1": "UI Designing",
+      "h4_text_2": "Mobile Dev",
+      "h4_text_3": "Quality Test",
+      "h4_text_4": "Production",
+      "h4_text_5": "24/7 Support",
+      "h4_text_6": "Best Rated"
+     }
+    },
+    {
+     "template": "g8-section-v3",
+     "values": {
+      "h2_text_1": "Who we are",
+      "img_src_1": "images/about.png",
+      "h3_text_1": "Our Design Studio",
+      "li_text_1": "Web design",
+      "li_text_2": "Development",
+      "li_text_3": "Mobile Dev",
+      "li_text_4": "Responsive Design",
+      "li_text_5": "Quality Test"
+     }
+    },
+    {
+     "template": "g8-section-v4",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v5",
+     "values": {
+      "span_text_1": "Sr. Developer",
+      "span_text_2": "Sr. Developer",
+      "span_text_3": "Jr. Associate"
+     }
+    },
+    {
+     "template": "g8-section-v6",
+     "values": {
+      "h2_text_1": "Testimonial"
+     }
+    },
+    {
+     "template": "g8-section-v7",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v8",
+     "values": {}
+    },
+    {
+     "template": "g8-section-v9",
+     "values": {
+      "h2_text_1": "Healty Report",
+      "strong_text_1": "Clients",
+      "strong_text_2": "Trainer",
+      "strong_text_3": "Programs",
+      "strong_text_4": "Successes"
+     }
+    },
+    {
+     "template": "g8-section-v10",
+     "values": {
+      "strong_text_1": "Amazing Company, Inc."
+     }
+    },
+    {
+     "template": "g8-footer-v1",
+     "values": {}
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/bootstrap.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/mousescroll.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/smoothscroll.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.prettyPhoto.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.isotope.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.inview.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/wow.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.ba-cond.min.js"
+     }
+    },
+    {
+     "template": "g8-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.slitslider.js"
+     }
+    },
+    {
+     "template": "g8-script-v2",
+     "values": {
+      "script_src_1": "js/slitslider-custom.js"
+     }
+    },
+    {
+     "template": "g8-script-v1",
+     "values": {
+      "script_src_1": "js/custom-scripts.js"
+     }
+    }
+   ]
+  }
+ }
+}

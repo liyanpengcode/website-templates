@@ -1,0 +1,147 @@
+{
+ "group": "g4",
+ "source": "agile-agency-free-bootstrap-web-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en-gb",
+    "class": "no-js"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "g4-head-v1",
+    "values": {
+     "title_text_1": "Agile Agency Free Bootstrap Web Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "g4-header-v1",
+     "values": {
+      "i_text_1": "{ Agile }",
+      "a_text_1": "Events"
+     }
+    },
+    {
+     "template": "g4-_top-v1",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v1",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v2",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v3",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v4",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v5",
+     "values": {
+      "h2_text_1": "Events",
+      "a_text_1": "Design",
+      "a_text_2": "Development",
+      "a_text_3": "Mobile"
+     }
+    },
+    {
+     "template": "g4-section-v6",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v7",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v8",
+     "values": {}
+    },
+    {
+     "template": "g4-footer-v1",
+     "values": {}
+    },
+    {
+     "template": "g4-section-v9",
+     "values": {}
+    },
+    {
+     "template": "g4-a-v1",
+     "values": {}
+    },
+    {
+     "template": "g4-script-v1",
+     "values": {
+      "script_src_1": "js/modernizr-latest.js"
+     }
+    },
+    {
+     "template": "g4-script-v2",
+     "values": {
+      "script_src_1": "js/jquery-1.8.2.min.js"
+     }
+    },
+    {
+     "template": "g4-script-v2",
+     "values": {
+      "script_src_1": "js/bootstrap.min.js"
+     }
+    },
+    {
+     "template": "g4-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.isotope.min.js"
+     }
+    },
+    {
+     "template": "g4-script-v2",
+     "values": {
+      "script_src_1": "js/fancybox/jquery.fancybox.pack.js"
+     }
+    },
+    {
+     "template": "g4-script-v2",
+     "values": {
+      "script_src_1": "js/jquery.nav.js"
+     }
+    },
+    {
+     "template": "g4-script-v1",
+     "values": {
+      "script_src_1": "js/jquery.fittext.js"
+     }
+    },
+    {
+     "template": "g4-script-v1",
+     "values": {
+      "script_src_1": "js/waypoints.js"
+     }
+    },
+    {
+     "template": "g4-script-v1",
+     "values": {
+      "script_src_1": "flexslider/jquery.flexslider.js"
+     }
+    },
+    {
+     "template": "g4-script-v2",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "g4-script-v1",
+     "values": {
+      "script_src_1": "js/owl-carousel/owl.carousel.js"
+     }
+    }
+   ]
+  }
+ }
+}
