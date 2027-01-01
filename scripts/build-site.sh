@@ -16,3 +16,6 @@ for f in Path("_site").rglob("*.html"):
         src = os.path.relpath("_site/i18n.js", f.parent).replace(os.sep, "/")
         f.write_bytes(b[:i] + f'<script charset="utf-8" src="{src}"></script>'.encode() + b[i:])
 PYI
+
+(cd web && npm install && npx astro build --base /website-templates/restaurant)
+cp -R web/dist _site/restaurant

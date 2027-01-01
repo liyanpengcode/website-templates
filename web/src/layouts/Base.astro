@@ -1,0 +1,23 @@
+---
+import 'bootstrap/dist/css/bootstrap.min.css';
+const { lang, t, color } = Astro.props;
+---
+<!doctype html>
+<html lang={lang}>
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{t.name}</title><meta name="description" content={t.description} />
+</head>
+<body style={`--brand:${color}`}>
+  <slot />
+  <script>import 'bootstrap/js/dist/collapse';
+    import 'bootstrap/js/dist/carousel';
+    import 'bootstrap/js/dist/modal';</script>
+</body>
+</html>
+<style is:global>
+  html { scroll-behavior: smooth; scroll-padding-top: 4rem; }
+  .btn-brand { background: var(--brand); color: #fff; }
+  .btn-brand:hover { filter: brightness(1.15); color: #fff; }
+  section { padding: 4.5rem 0; }
+</style>

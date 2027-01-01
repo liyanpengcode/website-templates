@@ -1,0 +1,11 @@
+---
+import { img } from '../content.js';
+const { id, title, items, images, prices, bg } = Astro.props;
+---
+<section id={id} class:list={[{ 'bg-light': bg }]}><div class="container"><h2 class="text-center mb-4">{title}</h2>
+  <div class="row g-4 justify-content-center">{items.map((item, i) => (
+    <div class="col-md-4"><div class="card h-100 border-0 shadow-sm text-center">
+      {images && <img class="card-img-top" src={img(images[i])} alt={item.title} loading="lazy" />}
+      <div class="card-body"><h3 class="h5">{item.title}</h3>{prices && <p class="display-6">{prices[i]}</p>}<p class="mb-0">{item.text}</p></div></div></div>
+  ))}</div>
+</div></section>

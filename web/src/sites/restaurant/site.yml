@@ -1,0 +1,22 @@
+color: "#a4442a"
+sections: [hero, about, services, menu, pricing, team, gallery, news, contact]
+email: hello@example.com
+phone: "+1 000 000 0000"
+hero: hero.webp
+dishes: [{image: dish1.webp, price: "$12"}, {image: dish2.webp, price: "$18"}, {image: dish3.webp, price: "$9"}]
+gallery: [g1.webp, g2.webp, g3.webp, g4.webp, g5.webp, g6.webp]
+slides: [hero.webp, hero2.webp]
+plans: ["$25", "$45", "$80"]
+team: [team1.webp, team2.webp]
+news: [n1.webp, n2.webp]
+address: "Monument Circle, Indianapolis, IN"
+
+# 社交媒体：把网址换成自己的；删掉某一行，该图标就不显示
+social:
+  facebook: "https://facebook.com/"
+  instagram: "https://instagram.com/"
+  twitter-x: "https://x.com/"
+  youtube: "https://youtube.com/"
+  tiktok: "https://tiktok.com/"
+  whatsapp: "https://wa.me/10000000000"
+wechat: "your_wechat_id"

@@ -1,0 +1,15 @@
+---
+import { img } from '../content.js';
+const { t, site } = Astro.props;
+---
+<section id="gallery"><div class="container"><h2 class="text-center mb-4">{t.gallery.title}</h2>
+  <div class="row g-3">{site.gallery.map((g) => <div class="col-6 col-md-4"><button type="button" class="btn p-0" data-bs-toggle="modal" data-bs-target="#zoom" data-src={img(g)}><img class="img-fluid rounded" src={img(g)} alt={t.gallery.alt} loading="lazy" /></button></div>)}</div>
+</div></section>
+<div class="modal fade" id="zoom" tabindex="-1" aria-label={t.gallery.title}><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content">
+  <button type="button" class="btn-close ms-auto m-2" data-bs-dismiss="modal" aria-label={t.ui.close} /><img class="img-fluid" alt={t.gallery.alt} />
+</div></div></div>
+<script>
+  document.getElementById('zoom').addEventListener('show.bs.modal', (e) => {
+    e.target.querySelector('img').src = e.relatedTarget.dataset.src;
+  });
+</script>

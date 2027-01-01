@@ -1,0 +1,13 @@
+name: Tu Restaurante
+description: Cocina de temporada, hecha cada día.
+nav: {about: Nosotros, menu: Carta, gallery: Galería, contact: Contacto, services: Servicios, pricing: Precios, team: Equipo, news: Noticias}
+hero: {title: "Buena comida, mesa acogedora", text: Platos de temporada preparados a diario., button: Ver la carta}
+about: {title: Sobre nosotros, text: "Somos una cocina de barrio. Usamos productos locales y cambiamos la carta con las estaciones.", hours: "Abierto de martes a domingo, 11:00–22:00"}
+menu: {title: Nuestra carta, items: [{title: Ensalada de la huerta, text: Hojas frescas con aliño de la casa.}, {title: Plato a la brasa, text: Hecho al carbón con verduras.}, {title: Postre de la casa, text: Preparado cada mañana.}]}
+gallery: {title: Galería, alt: Foto de nuestro restaurante}
+contact: {title: Reserva una mesa, name: Tu nombre, message: "Fecha, hora y número de personas", send: Enviar por correo, note: Se abrirá tu aplicación de correo.}
+services: {title: "Nuestros servicios", items: [{title: "En el local", text: "Un salón tranquilo para cualquier comida."}, {title: "Para llevar", text: "Pide antes y recoge."}, {title: "Catering", text: "Comida para tus eventos."}]}
+pricing: {title: "Menús cerrados", items: [{title: "Almuerzo", text: "Entrante y principal"}, {title: "Cena", text: "Tres platos"}, {title: "Banquete", text: "Cinco platos para compartir"}]}
+team: {title: "Nuestro equipo", items: [{title: "Chef principal", text: "Dirige la cocina."}, {title: "Anfitrión", text: "Cuida tu visita."}]}
+news: {title: "Últimas noticias", items: [{title: "Carta de temporada", text: "Llegaron los nuevos platos."}, {title: "Fines de semana", text: "Música en vivo los sábados."}]}
+ui: {map: "Cómo llegar", prev: "Anterior", next: "Siguiente", close: "Cerrar"}

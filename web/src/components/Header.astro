@@ -1,0 +1,18 @@
+---
+import { langs, base } from '../content.js';
+const { lang, t, sections } = Astro.props;
+---
+<nav class="navbar navbar-expand-xl bg-white sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#top">{t.name}</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-label="Menu"><span class="navbar-toggler-icon"></span></button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        {sections.filter((s) => t.nav[s]).map((s) => <li class="nav-item"><a class="nav-link" href={`#${s}`}>{t.nav[s]}</a></li>)}
+      </ul>
+      <div class="ms-xl-3 d-flex gap-2">
+        {Object.entries(langs).map(([code, label]) => <a class:list={['btn btn-sm', code === lang ? 'btn-brand' : 'btn-outline-secondary']} href={`${base}/${code}/`} hreflang={code}>{label}</a>)}
+      </div>
+    </div>
+  </div>
+</nav>

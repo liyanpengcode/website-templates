@@ -1,0 +1,13 @@
+name: Your Restaurant
+description: Fresh seasonal food, cooked daily.
+nav: {about: About, menu: Menu, gallery: Gallery, contact: Contact, services: Services, pricing: Prices, team: Team, news: News}
+hero: {title: "Good food, warm table", text: Seasonal dishes made fresh every day., button: See the menu}
+about: {title: About us, text: "We are a neighborhood kitchen. We cook with local produce and change the menu with the seasons.", hours: "Open Tuesday to Sunday, 11:00–22:00"}
+menu: {title: Our menu, items: [{title: Garden salad, text: Crisp greens and house dressing.}, {title: Grilled main, text: Charcoal grilled with vegetables.}, {title: House dessert, text: Made in our kitchen each morning.}]}
+gallery: {title: Gallery, alt: Photo from our restaurant}
+contact: {title: Book a table, name: Your name, message: "Date, time and number of guests", send: Send by email, note: This opens your email app.}
+services: {title: "Services", items: [{title: "Dine in", text: "A relaxed room for any meal."}, {title: "Takeaway", text: "Order ahead and pick up."}, {title: "Catering", text: "Food for your events."}]}
+pricing: {title: "Set menus", items: [{title: "Lunch", text: "Starter and main"}, {title: "Dinner", text: "Three courses"}, {title: "Feast", text: "Five courses for sharing"}]}
+team: {title: "Our team", items: [{title: "Head chef", text: "Leads the kitchen."}, {title: "Host", text: "Looks after your visit."}]}
+news: {title: "Latest news", items: [{title: "New season menu", text: "Fresh dishes have arrived."}, {title: "Weekend events", text: "Live music on Saturdays."}]}
+ui: {map: "Find us", prev: "Previous", next: "Next", close: "Close"}

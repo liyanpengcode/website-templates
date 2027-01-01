@@ -1,0 +1,1 @@
+{"name":"web","private":true,"type":"module","scripts":{"dev":"astro dev","build":"astro build"},"dependencies":{"@fontsource/playfair-display":"5.1.0","astro":"5.13.0","bootstrap":"5.3.3","bootstrap-icons":"1.11.3","js-yaml":"4.1.0"}}

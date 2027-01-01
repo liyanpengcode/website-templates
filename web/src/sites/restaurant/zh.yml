@@ -1,0 +1,13 @@
+name: 您的餐厅
+description: 时令食材，每日现做。
+nav: {about: 关于我们, menu: 菜单, gallery: 图库, contact: 联系我们, services: 服务, pricing: 价格, team: 团队, news: 新闻}
+hero: {title: 好味道，暖餐桌, text: 时令菜肴，每天新鲜制作。, button: 查看菜单}
+about: {title: 关于我们, text: "我们是一家社区小馆，选用本地食材，菜单随季节更换。", hours: "周二至周日营业，11:00–22:00"}
+menu: {title: 本店菜单, items: [{title: 田园沙拉, text: 爽脆时蔬配自制酱汁。}, {title: 炭烤主菜, text: 炭火烤制，搭配时蔬。}, {title: 招牌甜点, text: 每天早晨现做。}]}
+gallery: {title: 图库, alt: 餐厅实拍}
+contact: {title: 预订座位, name: 您的姓名, message: 日期、时间和人数, send: 通过邮件发送, note: 将打开您的邮件应用。}
+services: {title: "我们的服务", items: [{title: "堂食", text: "舒适的用餐环境。"}, {title: "外带", text: "提前下单，到店自取。"}, {title: "宴会外烩", text: "为您的活动备餐。"}]}
+pricing: {title: "超值套餐", items: [{title: "午餐", text: "前菜加主菜"}, {title: "晚餐", text: "三道式"}, {title: "盛宴", text: "五道菜，适合分享"}]}
+team: {title: "我们的团队", items: [{title: "主厨", text: "负责后厨出品。"}, {title: "领班", text: "照顾您的用餐体验。"}]}
+news: {title: "最新消息", items: [{title: "当季新菜单", text: "时令新菜已上线。"}, {title: "周末活动", text: "每周六现场音乐。"}]}
+ui: {map: "到店路线", prev: "上一张", next: "下一张", close: "关闭"}

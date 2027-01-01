@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import Header from '../../components/Header.astro';
+import Hero from '../../components/Hero.astro';
+import About from '../../components/About.astro';
+import Menu from '../../components/Menu.astro';
+import Cards from '../../components/Cards.astro';
+import Gallery from '../../components/Gallery.astro';
+import Footer from '../../components/Footer.astro';
+import Contact from '../../components/Contact.astro';
+import { langs, load } from '../../content.js';
+
+export const getStaticPaths = () => Object.keys(langs).map((lang) => ({ params: { lang } }));
+const { lang } = Astro.params;
+const site = load('restaurant', 'site');
+const t = load('restaurant', lang);
+const parts = { hero: Hero, about: About, menu: Menu, gallery: Gallery, contact: Contact };
+---
+<Base lang={lang} t={t} color={site.color}>
+  <Header lang={lang} t={t} sections={site.sections} />
+  {site.sections.map((name) => {
+    const Section = parts[name];
+    if (Section) return <Section t={t} site={site} lang={lang} />;
+    return <Cards id={name} title={t[name].title} items={t[name].items} bg={name === 'pricing'}
+      images={name === 'team' ? site.team : name === 'news' ? site.news : undefined} prices={name === 'pricing' ? site.plans : undefined} />;
+  })}
+  <Footer lang={lang} t={t} site={site} />
+</Base>
