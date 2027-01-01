@@ -1,0 +1,606 @@
+{
+ "source": "car-care-auto-mobile-html5-bootstrap-web-template",
+ "pages": {
+  "about": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Car Care auto-mobile html5 bootstrap web template | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v0",
+       "values": {
+        "a_href_1": "services.html",
+        "a_text_1": "Services"
+       }
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "About Us"
+       }
+      },
+      {
+       "template": "content-v5",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Car Care 2015 All right reserved. By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "contact": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Car Care auto-mobile html5 web template | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v6",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Contact Us"
+       }
+      },
+      {
+       "template": "content-v13",
+       "values": {
+        "div_style_1": "overflow:hidden;height:500px;width:600px;",
+        "div_style_2": "height:500px;width:600px;"
+       }
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Car Care 2015 All right reserved. By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v0",
+     "values": {
+      "script_src_1": "js/validate.js"
+     }
+    }
+   ]
+  },
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v2",
+    "values": {
+     "title_text_1": "Car Care Free Bootstrap Theme | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v7",
+       "values": {}
+      },
+      {
+       "template": "featured-v1",
+       "values": {
+        "h3_text_1": "Best Service",
+        "p_text_1": "Doloribus omnis minus temporibus perferendis ipsa architecto non.",
+        "h3_text_2": "Quality Assurance",
+        "p_text_2": "Lorem ipsum dolor sit amet, consectetur adipisicing elitincidunt.",
+        "h3_text_3": "Best In Industry",
+        "p_text_3": "Lorem ipsum dolor sit amet, consectetur adipiscing elit donec."
+       }
+      },
+      {
+       "template": "section-v2",
+       "values": {}
+      },
+      {
+       "template": "section-2-v2",
+       "values": {}
+      },
+      {
+       "template": "content-v14",
+       "values": {}
+      },
+      {
+       "template": "div-v2",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Car Care 2015 All right reserved. By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v0",
+     "values": {
+      "script_src_1": "js/owl-carousel/owl.carousel.js"
+     }
+    }
+   ]
+  },
+  "portfolio": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Free Bootstrap website | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v8",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Portfolio"
+       }
+      },
+      {
+       "template": "content-v4",
+       "values": {
+        "a_text_1": "Web design",
+        "a_text_2": "Mobile App",
+        "a_text_3": "UI design",
+        "li_class_1": "item-thumbs col-lg-3 design",
+        "i_class_1": "icon-info-blocks fa fa-search",
+        "li_class_2": "item-thumbs col-lg-3 design",
+        "i_class_2": "icon-info-blocks fa fa-search",
+        "li_class_3": "item-thumbs col-lg-3 photography",
+        "i_class_3": "icon-info-blocks fa fa-search",
+        "li_class_4": "item-thumbs col-lg-3 design",
+        "i_class_4": "icon-info-blocks fa fa-search",
+        "li_class_5": "item-thumbs col-lg-3 photography",
+        "i_class_5": "icon-info-blocks fa fa-search",
+        "li_class_6": "item-thumbs col-lg-3 photography",
+        "i_class_6": "icon-info-blocks fa fa-search",
+        "li_class_7": "item-thumbs col-lg-3 design",
+        "i_class_7": "icon-info-blocks fa fa-search",
+        "li_class_8": "item-thumbs col-lg-3 design",
+        "i_class_8": "icon-info-blocks fa fa-search"
+       }
+      },
+      {
+       "template": "footer-v1",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Car Care 2015 All right reserved. By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "pricing": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Car Care web html template | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v5",
+       "values": {
+        "a_href_1": "services.html",
+        "a_text_1": "Services"
+       }
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Pricing"
+       }
+      },
+      {
+       "template": "content-v15",
+       "values": {
+        "div_class_1": "col-lg-3",
+        "div_class_2": "col-lg-3",
+        "div_class_3": "col-lg-3",
+        "div_class_4": "col-lg-3"
+       }
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Car Care 2015 All right reserved. By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "services": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v1",
+    "values": {
+     "title_text_1": "Car Care Free Bootstrap HTML5 Templates | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v9",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Services"
+       }
+      },
+      {
+       "template": "content-v12",
+       "values": {
+        "h2_text_1": "Web Development",
+        "h2_text_2": "Mobile Development",
+        "h2_text_3": "Responsive Design"
+       }
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Car Care 2015 All right reserved. By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  }
+ }
+}

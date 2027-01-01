@@ -1,0 +1,87 @@
+<script>
+// API Configuration
+const API_BASE_URL = 'http://localhost:3000/api';
+
+// Load portfolio data
+async function loadPortfolio() {
+    try {
+        const response = await fetch(`${API_BASE_URL}/portfolio`);
+        const result = await response.json();
+        
+        if (result.success && result.data.length > 0) {
+            updatePortfolio(result.data);
+        }
+    } catch (error) {
+        console.error('Error loading portfolio:', error);
+    }
+}
+
+// Update portfolio HTML
+function updatePortfolio(portfolio) {
+    const portfolioContainer = document.querySelector('#thumbs');
+    if (portfolioContainer) {
+        const portfolioItems = portfolio.map((item, index) => `
+            <li class="item-thumbs col-lg-3 design" data-id="id-${index}" data-type="${item.category}">
+                <a class="hover-wrap fancybox" data-fancybox-group="gallery" title="${item.title}" href="${item.image}">
+                    <span class="overlay-img"></span>
+                    <span class="overlay-img-thumb"><i class="icon-info-blocks fa fa-code"></i></span>
+                </a>
+                <img src="${item.thumbnail}" alt="${item.title}">
+            </li>
+        `).join('');
+        
+        portfolioContainer.innerHTML = portfolioItems;
+        
+        // Reinitialize portfolio filter if needed
+        if (typeof $ !== 'undefined' && $.fn.quicksand) {
+            // Reinitialize portfolio filtering
+            $('#thumbs').quicksand($('#thumbs li'), {
+                adjustHeight: 'auto',
+                duration: 800
+            });
+        }
+    }
+}
+
+// Portfolio filter functionality
+function initializePortfolioFilter() {
+    const filterButtons = document.querySelectorAll('.portfolio-categ.filter li');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            
+            // Remove active class from all buttons
+            filterButtons.forEach(btn => btn.classList.remove('active'));
+            
+            // Add active class to clicked button
+            this.classList.add('active');
+            
+            // Get filter category
+            const filterCategory = this.classList.contains('all') ? 'all' : this.classList[0];
+            
+            // Filter portfolio items
+            filterPortfolioItems(filterCategory);
+        });
+    });
+}
+
+// Filter portfolio items
+function filterPortfolioItems(category) {
+    const portfolioItems = document.querySelectorAll('#thumbs li');
+    
+    portfolioItems.forEach(item => {
+        if (category === 'all' || item.getAttribute('data-type') === category) {
+            item.style.display = 'block';
+        } else {
+            item.style.display = 'none';
+        }
+    });
+}
+
+// Load all data when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    loadPortfolio();
+    initializePortfolioFilter();
+});
+</script>

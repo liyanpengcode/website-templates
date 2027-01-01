@@ -1,0 +1,132 @@
+<script>
+// API Configuration
+const API_BASE_URL = 'http://localhost:3000/api';
+
+// Load slides data
+async function loadSlides() {
+    try {
+        const response = await fetch(`${API_BASE_URL}/slides`);
+        const result = await response.json();
+        
+        if (result.success && result.data.length > 0) {
+            updateSlides(result.data);
+        }
+    } catch (error) {
+        console.error('Error loading slides:', error);
+    }
+}
+
+// Update slides HTML
+function updateSlides(slides) {
+    const slidesContainer = document.querySelector('#main-slider .slides');
+    if (slidesContainer) {
+        slidesContainer.innerHTML = slides.map((slide, index) => `
+            <li>
+                <img src="${slide.image}" alt="${slide.title}" />
+                <div class="flex-caption">
+                    <div class="item_introtext">
+                        <strong>${slide.title}</strong>
+                        <p>${slide.subtitle}</p>
+                    </div>
+                </div>
+            </li>
+        `).join('');
+        
+        // Reinitialize FlexSlider
+        if (typeof $ !== 'undefined' && $.fn.flexslider) {
+            $('#main-slider').flexslider({
+                animation: "fade",
+                slideshow: true,
+                slideshowSpeed: 7000,
+                animationDuration: 600,
+                prevText: "",
+                nextText: "",
+            });
+        }
+    }
+}
+
+// Load featured courses
+async function loadFeaturedCourses() {
+    try {
+        const response = await fetch(`${API_BASE_URL}/courses?featured=true`);
+        const result = await response.json();
+        
+        if (result.success && result.data.length > 0) {
+            updateFeaturedCourses(result.data);
+        }
+    } catch (error) {
+        console.error('Error loading featured courses:', error);
+    }
+}
+
+// Update featured courses HTML
+function updateFeaturedCourses(courses) {
+    const coursesContainer = document.querySelector('.courses .container .row:last-child');
+    if (coursesContainer && courses.length > 0) {
+        const courseCards = courses.slice(0, 6).map(course => `
+            <div class="col-md-4">
+                <div class="textbox">
+                    <h3>${course.title}</h3>
+                    <p>${course.description}</p>
+                    <div class="course-meta">
+                        <span class="duration"><i class="fa fa-clock-o"></i> ${course.duration}</span>
+                        ${course.price ? `<span class="price"><i class="fa fa-dollar"></i> $${course.price}</span>` : ''}
+                    </div>
+                </div>
+            </div>
+        `).join('');
+        
+        coursesContainer.innerHTML = courseCards;
+    }
+}
+
+// Load testimonials
+async function loadTestimonials() {
+    try {
+        const response = await fetch(`${API_BASE_URL}/testimonials?featured=true`);
+        const result = await response.json();
+        
+        if (result.success && result.data.length > 0) {
+            updateTestimonials(result.data);
+        }
+    } catch (error) {
+        console.error('Error loading testimonials:', error);
+    }
+}
+
+// Update testimonials HTML
+function updateTestimonials(testimonials) {
+    const carouselInner = document.querySelector('#carousel-example-generic .carousel-inner');
+    const indicators = document.querySelector('#carousel-example-generic .carousel-indicators');
+    
+    if (carouselInner && testimonials.length > 0) {
+        // Update carousel items
+        carouselInner.innerHTML = testimonials.map((testimonial, index) => `
+            <div class="item ${index === 0 ? 'active' : ''}">
+                <p>${testimonial.content}</p>
+                <p>
+                    <b>- ${testimonial.name} -</b>
+                    ${testimonial.position ? `<br><small>${testimonial.position}${testimonial.company ? ` at ${testimonial.company}` : ''}</small>` : ''}
+                </p>
+            </div>
+        `).join('');
+        
+        // Update indicators
+        if (indicators) {
+            indicators.innerHTML = testimonials.map((_, index) => `
+                <li data-target="#carousel-example-generic" data-slide-to="${index}" class="${index === 0 ? 'active' : ''}">
+                    <a href="#"></a>
+                </li>
+            `).join('');
+        }
+    }
+}
+
+// Load all data when page loads
+document.addEventListener('DOMContentLoaded', function() {
+    loadSlides();
+    loadFeaturedCourses();
+    loadTestimonials();
+});
+</script>

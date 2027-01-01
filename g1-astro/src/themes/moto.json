@@ -1,0 +1,584 @@
+{
+ "source": "moto-business-html5-responsive-web-template",
+ "pages": {
+  "about": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Moto consulting Free HTML5 responsive Template | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v0",
+       "values": {
+        "a_href_1": "services.html",
+        "a_text_1": "Services"
+       }
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Home | About Us"
+       }
+      },
+      {
+       "template": "content-v23",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Site name 2015 All right reserved. Template by "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "contact": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Moto Responsive Bootstrap themes | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v6",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Home | Contact Us"
+       }
+      },
+      {
+       "template": "content-v24",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Site name 2015 All right reserved. Template by "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v0",
+     "values": {
+      "script_src_1": "js/validate.js"
+     }
+    }
+   ]
+  },
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v2",
+    "values": {
+     "title_text_1": "Moto Free Bootstrap Theme | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v7",
+       "values": {}
+      },
+      {
+       "template": "featured-v2",
+       "values": {}
+      },
+      {
+       "template": "section-v5",
+       "values": {}
+      },
+      {
+       "template": "content-v25",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Site name 2015 All right reserved. Template by "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v0",
+     "values": {
+      "script_src_1": "js/owl-carousel/owl.carousel.js"
+     }
+    }
+   ]
+  },
+  "portfolio": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Free Bootstrap website | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v8",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Home | Portfolio"
+       }
+      },
+      {
+       "template": "content-v4",
+       "values": {
+        "a_text_1": "Web design",
+        "a_text_2": "Mobile App",
+        "a_text_3": "UI design",
+        "li_class_1": "item-thumbs col-lg-3 design",
+        "i_class_1": "icon-info-blocks fa fa-search",
+        "li_class_2": "item-thumbs col-lg-3 design",
+        "i_class_2": "icon-info-blocks fa fa-search",
+        "li_class_3": "item-thumbs col-lg-3 photography",
+        "i_class_3": "icon-info-blocks fa fa-search",
+        "li_class_4": "item-thumbs col-lg-3 design",
+        "i_class_4": "icon-info-blocks fa fa-search",
+        "li_class_5": "item-thumbs col-lg-3 photography",
+        "i_class_5": "icon-info-blocks fa fa-search",
+        "li_class_6": "item-thumbs col-lg-3 photography",
+        "i_class_6": "icon-info-blocks fa fa-search",
+        "li_class_7": "item-thumbs col-lg-3 design",
+        "i_class_7": "icon-info-blocks fa fa-search",
+        "li_class_8": "item-thumbs col-lg-3 design",
+        "i_class_8": "icon-info-blocks fa fa-search"
+       }
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Site name 2015 All right reserved. Template by "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "pricing": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Moto consulting template | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v5",
+       "values": {
+        "a_href_1": "services.html",
+        "a_text_1": "Services"
+       }
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Home | Pricing"
+       }
+      },
+      {
+       "template": "content-v15",
+       "values": {
+        "div_class_1": "col-lg-3",
+        "div_class_2": "col-lg-3",
+        "div_class_3": "col-lg-3",
+        "div_class_4": "col-lg-3"
+       }
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Site name 2015 All right reserved. Template by "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "services": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v1",
+    "values": {
+     "title_text_1": "Moto Business HTML5 Responsive Web Template | webthemez"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v9",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Home | Services"
+       }
+      },
+      {
+       "template": "content-v26",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Target company Inc",
+        "span_text_1": "© Site name 2015 All right reserved. Template by "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  }
+ }
+}

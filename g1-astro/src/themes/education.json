@@ -1,0 +1,600 @@
+{
+ "source": "above-educational-bootstrap-responsive-template",
+ "pages": {
+  "about": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Above Multi-purpose Free Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v0",
+       "values": {
+        "a_href_1": "courses.html",
+        "a_text_1": "Courses"
+       }
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "About Us"
+       }
+      },
+      {
+       "template": "content-v0",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Abovecompany Inc",
+        "span_text_1": "© Above Site All right reserved. Template By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  },
+  "contact": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Above Multi-purpose Free Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v1",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Contact Us"
+       }
+      },
+      {
+       "template": "content-v1",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Abovecompany Inc",
+        "span_text_1": "© Above Site All right reserved. Template By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v0",
+     "values": {
+      "script_src_1": "js/validate.js"
+     }
+    },
+    {
+     "template": "script-12-v0",
+     "values": {}
+    },
+    {
+     "template": "script-13-v0",
+     "values": {}
+    }
+   ]
+  },
+  "courses": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v1",
+    "values": {
+     "title_text_1": "Above Multi-purpose Free Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v2",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Courses"
+       }
+      },
+      {
+       "template": "content-v2",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Abovecompany Inc",
+        "span_text_1": "© Above Site All right reserved. Template By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v1",
+     "values": {}
+    }
+   ]
+  },
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v2",
+    "values": {
+     "title_text_1": "Above Multi-purpose Free Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v3",
+       "values": {}
+      },
+      {
+       "template": "featured-v0",
+       "values": {}
+      },
+      {
+       "template": "section-v0",
+       "values": {}
+      },
+      {
+       "template": "content-v3",
+       "values": {
+        "p_text_1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident",
+        "p_text_2": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident",
+        "p_text_3": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident",
+        "h3_text_1": "User Experiance",
+        "p_text_4": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores quae porro consequatur aliquam, incidunt eius magni provident"
+       }
+      },
+      {
+       "template": "div-v0",
+       "values": {}
+      },
+      {
+       "template": "section-2-v0",
+       "values": {}
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Abovecompany Inc",
+        "span_text_1": "© Above Site All right reserved. Template By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v0",
+     "values": {
+      "script_src_1": "js/owl-carousel/owl.carousel.js"
+     }
+    },
+    {
+     "template": "script-12-v1",
+     "values": {}
+    }
+   ]
+  },
+  "portfolio": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Above Multi-purpose Free Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v4",
+       "values": {}
+      },
+      {
+       "template": "inner-headline-v0",
+       "values": {
+        "h2_text_1": "Portfolio"
+       }
+      },
+      {
+       "template": "content-v4",
+       "values": {
+        "a_text_1": "Web design",
+        "a_text_2": "Mobile App",
+        "a_text_3": "UI design",
+        "li_class_1": "item-thumbs col-lg-3 design",
+        "i_class_1": "icon-info-blocks fa fa-code",
+        "li_class_2": "item-thumbs col-lg-3 design",
+        "i_class_2": "icon-info-blocks fa fa-code",
+        "li_class_3": "item-thumbs col-lg-3 photography",
+        "i_class_3": "icon-info-blocks fa fa-code",
+        "li_class_4": "item-thumbs col-lg-3 design",
+        "i_class_4": "icon-info-blocks fa fa-code",
+        "li_class_5": "item-thumbs col-lg-3 photography",
+        "i_class_5": "icon-info-blocks fa fa-code",
+        "li_class_6": "item-thumbs col-lg-3 photography",
+        "i_class_6": "icon-info-blocks fa fa-code",
+        "li_class_7": "item-thumbs col-lg-3 design",
+        "i_class_7": "icon-info-blocks fa fa-code",
+        "li_class_8": "item-thumbs col-lg-3 design",
+        "i_class_8": "icon-info-blocks fa fa-code"
+       }
+      },
+      {
+       "template": "footer-v0",
+       "values": {
+        "strong_text_1": "Abovecompany Inc",
+        "span_text_1": "© Above Site All right reserved. Template By "
+       }
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    },
+    {
+     "template": "script-11-v2",
+     "values": {}
+    }
+   ]
+  },
+  "pricing": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {},
+   "head": {
+    "template": "head-v0",
+    "values": {
+     "title_text_1": "Above Multi-purpose Free Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "wrap": "div",
+     "attrs": {
+      "id": "wrapper"
+     },
+     "children": [
+      {
+       "template": "header-v5",
+       "values": {
+        "a_href_1": "courses.html",
+        "a_text_1": "Courses"
+       }
+      },
+      {
+       "template": "inner-headline-v1",
+       "values": {}
+      }
+     ]
+    },
+    {
+     "template": "a-v0",
+     "values": {}
+    },
+    {
+     "template": "script-v0",
+     "values": {}
+    },
+    {
+     "template": "script-2-v0",
+     "values": {}
+    },
+    {
+     "template": "script-3-v0",
+     "values": {}
+    },
+    {
+     "template": "script-4-v0",
+     "values": {}
+    },
+    {
+     "template": "script-5-v0",
+     "values": {}
+    },
+    {
+     "template": "script-6-v0",
+     "values": {}
+    },
+    {
+     "template": "script-7-v0",
+     "values": {}
+    },
+    {
+     "template": "script-8-v0",
+     "values": {}
+    },
+    {
+     "template": "script-9-v0",
+     "values": {}
+    },
+    {
+     "template": "script-10-v0",
+     "values": {
+      "script_src_1": "js/custom.js"
+     }
+    }
+   ]
+  }
+ }
+}
