@@ -1,0 +1,31 @@
+name: Deploy themes
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          for g in g1 g2; do
+            (cd $g-astro && npm install && npm run build)
+            mkdir -p _site/$g && cp -R $g-astro/dist/. _site/$g/
+          done
+          echo '<a href="g1/">G1</a> | <a href="g2/fitness/">G2</a>' > _site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
