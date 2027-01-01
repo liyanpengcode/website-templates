@@ -10,7 +10,6 @@
 | `templates/onepage/` | 单页推广网站,8 个主题(健身、美容、主机、通用企业) |
 | `templates/industry/` | 行业主题,25 个(摄影、婚礼、医疗、酒店、音乐、简历等) |
 | `templates/standalone/` | 9 个独立模板(后台管理、咖啡店、App 推广等) |
-| `templates/demos/` | 2 个小示例 |
 | `backend/node/` | Node.js 后端(登录、接口、MongoDB) |
 | `backend/java-deploy/` | Docker 和服务器部署配置 |
 | `scripts/` | `start.sh` 本地启动,`build-site.sh` 构建网站 |
