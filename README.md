@@ -1,21 +1,27 @@
-# HTML5 Website Templates (For Begginers and Professionals)
- 
-> *Click &#9733; if you like the project. Your contributions are heartily ♡ welcome.*
+# 网站模板库
 
-<br/>
+在线预览:https://liyanpengcode.github.io/website-templates/
 
-## Table of contents
+## 目录说明
 
+| 目录 | 内容 |
+|---|---|
+| `templates/multipage/` | 企业多页网站,11 个主题(餐饮、教育、汽车、房产、通用企业) |
+| `templates/onepage/` | 单页推广网站,8 个主题(健身、美容、主机、通用企业) |
+| `templates/industry/` | 行业主题,25 个(摄影、婚礼、医疗、酒店、音乐、简历等) |
+| `templates/standalone/` | 9 个独立模板(后台管理、咖啡店、App 推广等) |
+| `templates/demos/` | 2 个小示例 |
+| `backend/node/` | Node.js 后端(登录、接口、MongoDB) |
+| `backend/java-deploy/` | Docker 和服务器部署配置 |
+| `scripts/` | `start.sh` 本地启动,`build-site.sh` 构建网站 |
+| `docs/` | 文档(`old/` 是旧文档,里面的路径已过时) |
 
+## 常用操作
 
-|Sl.No| Template Name  | Live Example |
-|-----|----------------|--------------|
-|  12   | businessline-corporate-portfolio-bootstrap-responsive-web-template|[live example](https://learning-zone.github.io/website-templates/businessline-corporate-portfolio-bootstrap-responsive-web-template/)|		
-|  14   | coffee-shop-free-html5-template								      |[live example](https://learning-zone.github.io/website-templates/coffee-shop-free-html5-template/)|								      
-|  19   | eat-restaurant-bootstrap-html5-template						      |[live example](https://learning-zone.github.io/website-templates/eat-restaurant-bootstrap-html5-template/)|						      
-|  26   | free-bootstrap-admin-template-dream							      |[live example](https://learning-zone.github.io/website-templates/free-bootstrap-admin-template-dream/)|							      
-|  35  | iam-html5-responsive-portfolio-resume-template				      |[live example](https://learning-zone.github.io/website-templates/iam-html5-responsive-portfolio-resume-template/)|				      
-|  37   | ideal-interior-design-free-bootstrap-website-template		      |[live example](https://learning-zone.github.io/website-templates/ideal-interior-design-free-bootstrap-website-template/)|		      
-|  40   | mobile-app-free-one-page-responsive-html5-landing-page		      |[live example](https://learning-zone.github.io/website-templates/mobile-app-free-one-page-responsive-html5-landing-page/)|		      
-|  52   | car-zone-automobile-bootstrap-responsive-web-template		      |[live example](https://learning-zone.github.io/website-templates/car-zone-automobile-bootstrap-responsive-web-template/)|		      
-|  53    | sb-admin-2													      |[live example](https://learning-zone.github.io/website-templates/sb-admin-2/)|													      
+- 本地启动后端和教育网站:`bash scripts/start.sh`,打开 http://localhost:4321/education/index.html
+- 改某个主题的文字:编辑 `templates/<类别>/src/themes/<主题名>.json`
+- 发布:推送到 `master`,GitHub Actions 自动部署
+
+## 来源
+
+模板来自 [learning-zone/website-templates](https://github.com/learning-zone/website-templates),版权归原作者所有。

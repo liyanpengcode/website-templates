@@ -18,12 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: |
-          for g in g1 g2 themes; do
-            (cd $g-astro && npm install && npm run build)
-            mkdir -p _site/$g && cp -R $g-astro/dist/. _site/$g/
-          done
-          echo '<a href="g1/">G1</a> | <a href="g2/fitness/">G2</a> | <a href="themes/">G3-G9</a>' > _site/index.html
+      - run: bash scripts/build-site.sh
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
