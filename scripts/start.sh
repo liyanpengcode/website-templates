@@ -4,6 +4,6 @@ set -e
 cd "$(dirname "$0")/.."
 (cd backend/node && npm install && npm run dev) &
 trap 'kill 0' EXIT
-cd templates/multipage
+cd app
 npm install
 npm run dev

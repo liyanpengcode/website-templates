@@ -1,5 +1,0 @@
----
-const themes = Object.keys(import.meta.glob('../themes/*.json')).map((p) => p.split('/').pop().replace('.json', ''));
----
-<html lang="zh"><head><meta charset="utf-8" /><title>G1 主题</title></head>
-<body><h1>G1 主题预览</h1><ul>{themes.map((t) => <li><a href={`${t}/index.html`}>{t}</a></li>)}</ul></body></html>

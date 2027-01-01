@@ -1,0 +1,171 @@
+{
+ "source": "cloud-hosting-free-bootstrap-responsive-website-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {
+    "id": "home"
+   },
+   "head": {
+    "template": "head-v1",
+    "values": {
+     "title_text_1": "Cloud-Hosting-Free-Bootstrap-Responsive-Webiste-Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "header-v1",
+     "values": {
+      "a_href_1": "#features",
+      "a_text_1": "Features",
+      "a_href_2": "#services",
+      "a_text_2": "Services",
+      "a_href_3": "#about",
+      "a_text_3": "About",
+      "a_href_4": "#pricing",
+      "a_text_4": "Pricing",
+      "a_href_5": "#our-team",
+      "a_text_5": "Team"
+     }
+    },
+    {
+     "template": "hero-banner-v2",
+     "values": {}
+    },
+    {
+     "template": "features-v1",
+     "values": {}
+    },
+    {
+     "template": "services-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "h2_text_1": "Best Hosting Service for You",
+      "p_class_1": "wow fadeInDown",
+      "h4_text_1": "Hosting",
+      "h4_text_2": "Special Hosting",
+      "h4_text_3": "Web Builder",
+      "h4_text_4": "cPanel Access",
+      "h4_text_5": "Windows",
+      "h4_text_6": "MySQL"
+     }
+    },
+    {
+     "template": "about-v2",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown"
+     }
+    },
+    {
+     "template": "portfolio-v2",
+     "values": {}
+    },
+    {
+     "template": "pricing-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown",
+      "div_text_1": "\n                                    Business\n                                ",
+      "div_text_2": "\n                                    Professional\n                                ",
+      "div_text_3": "\n                                    Extended\n                                "
+     }
+    },
+    {
+     "template": "business-stats-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "h2_text_1": "Business Stats",
+      "p_class_1": "wow fadeInDown",
+      "strong_text_1": "Completed",
+      "strong_text_2": "In Progress",
+      "strong_text_3": "Revenue"
+     }
+    },
+    {
+     "template": "our-team-v1",
+     "values": {
+      "h2_text_1": "Amazing Team",
+      "h3_text_1": "John Deo",
+      "span_text_1": "President",
+      "span_text_2": "Architect",
+      "span_text_3": "Manager"
+     }
+    },
+    {
+     "template": "testimonial-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown",
+      "blockquote_text_1": "Sontrary to popular belief, Lorem Ipsuis no simply random text. It has roots in a piece of classical Layears old. belief, Lorem Ipsuis not simply",
+      "h5_text_1": "John Bond",
+      "h6_text_1": "Lorem Ipsuis simply",
+      "blockquote_text_2": "Tontrary to popular belief, Lorem Ipsuis no simply random text. It has roots in a piece of classical Layears old. belief, Lorem Ipsuis not simply",
+      "h5_text_2": "John Bond",
+      "h6_text_2": "Lorem Ipsuis simply",
+      "blockquote_text_3": "Aontrary to popular belief, Lorem Ipsuis no simply random text. It has roots in a piece of classical Layears old. belief, Lorem Ipsuis not simply",
+      "h5_text_3": "John Bond",
+      "h6_text_3": "Lorem Ipsuis simply"
+     }
+    },
+    {
+     "template": "contact-us-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown"
+     }
+    },
+    {
+     "template": "contact-v1",
+     "values": {
+      "strong_text_1": "Amazing Company, Inc."
+     }
+    },
+    {
+     "template": "footer-v1",
+     "values": {
+      "div_text_1": "\n                    © 2015 Company Name. Template by "
+     }
+    },
+    {
+     "template": "script-v1",
+     "values": {}
+    },
+    {
+     "template": "script-2-v1",
+     "values": {}
+    },
+    {
+     "template": "script-3-v1",
+     "values": {}
+    },
+    {
+     "template": "script-4-v1",
+     "values": {}
+    },
+    {
+     "template": "script-5-v1",
+     "values": {}
+    },
+    {
+     "template": "script-6-v1",
+     "values": {}
+    },
+    {
+     "template": "script-7-v1",
+     "values": {}
+    },
+    {
+     "template": "script-8-v1",
+     "values": {}
+    },
+    {
+     "template": "script-9-v1",
+     "values": {}
+    }
+   ]
+  }
+ }
+}

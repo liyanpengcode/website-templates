@@ -1,0 +1,165 @@
+{
+ "source": "team-business-flat-bootstrap-html5-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {
+    "id": "home"
+   },
+   "head": {
+    "template": "head-v1",
+    "values": {
+     "title_text_1": "Team Business Flat Bootstrap Free HTML5 Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "header-v2",
+     "values": {
+      "a_href_1": "#products",
+      "a_text_1": "Products",
+      "a_href_2": "#services",
+      "a_text_2": "Services",
+      "a_href_3": "#about",
+      "a_text_3": "About",
+      "a_href_4": "#team",
+      "a_text_4": "Team",
+      "a_href_5": "#portfolio",
+      "a_text_5": "Portfolio"
+     }
+    },
+    {
+     "template": "hero-banner-v3",
+     "values": {
+      "h2_text_1": "The Best Flat Design",
+      "p_text_1": "Almost all quality improvement comes via simplification of design, manufacturing... layout, processes, and procedures..",
+      "a_text_1": "Learn More"
+     }
+    },
+    {
+     "template": "products-v1",
+     "values": {
+      "h4_text_1": "Mobile App",
+      "h4_text_2": "UX Services",
+      "h4_text_3": "Development",
+      "h4_text_4": "Web Development"
+     }
+    },
+    {
+     "template": "services-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "h2_text_1": "Our Services",
+      "p_class_1": "wow fadeInDown",
+      "h4_text_1": "Development",
+      "h4_text_2": "Web App Dev",
+      "h4_text_3": "UI Designing",
+      "h4_text_4": "Mobile Dev",
+      "h4_text_5": "Custom App",
+      "h4_text_6": "Testing"
+     }
+    },
+    {
+     "template": "about-v2",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown"
+     }
+    },
+    {
+     "template": "team-v1",
+     "values": {}
+    },
+    {
+     "template": "portfolio-v3",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "p_class_1": "wow fadeInDown"
+     }
+    },
+    {
+     "template": "business-stats-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "h2_text_1": "Business Stats",
+      "p_class_1": "wow fadeInDown",
+      "strong_text_1": "Completed",
+      "strong_text_2": "In Progress",
+      "strong_text_3": "Revenue"
+     }
+    },
+    {
+     "template": "pricing-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown",
+      "div_text_1": "\n                                    Business\n                                ",
+      "div_text_2": "\n                                    Professional\n                                ",
+      "div_text_3": "\n                                    Extended\n                                "
+     }
+    },
+    {
+     "template": "testimonial-v2",
+     "values": {}
+    },
+    {
+     "template": "contact-us-v1",
+     "values": {
+      "h2_class_1": "section-title wow fadeInDown",
+      "p_class_1": "wow fadeInDown"
+     }
+    },
+    {
+     "template": "contact-v1",
+     "values": {
+      "strong_text_1": "Amazing Company, Inc."
+     }
+    },
+    {
+     "template": "footer-v1",
+     "values": {
+      "div_text_1": "\n                    © 2015 Company Name. Template by "
+     }
+    },
+    {
+     "template": "script-v1",
+     "values": {}
+    },
+    {
+     "template": "script-2-v1",
+     "values": {}
+    },
+    {
+     "template": "script-3-v1",
+     "values": {}
+    },
+    {
+     "template": "script-4-v1",
+     "values": {}
+    },
+    {
+     "template": "script-5-v1",
+     "values": {}
+    },
+    {
+     "template": "script-6-v1",
+     "values": {}
+    },
+    {
+     "template": "script-7-v1",
+     "values": {}
+    },
+    {
+     "template": "script-8-v1",
+     "values": {}
+    },
+    {
+     "template": "script-9-v1",
+     "values": {}
+    }
+   ]
+  }
+ }
+}

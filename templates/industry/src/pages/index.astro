@@ -1,8 +1,0 @@
----
-const all = import.meta.glob('../themes/*.json', { eager: true, import: 'default' });
-const themes = Object.entries(all)
-  .map(([p, d]) => ({ name: p.split('/').pop().replace('.json', ''), group: d.group.toUpperCase() }))
-  .sort((a, b) => a.group.localeCompare(b.group) || a.name.localeCompare(b.name));
----
-<html lang="zh"><head><meta charset="utf-8" /><title>主题预览</title></head>
-<body><h1>主题预览</h1><ul>{themes.map((t) => <li>{t.group} <a href={`${t.name}/index.html`}>{t.name}</a></li>)}</ul></body></html>

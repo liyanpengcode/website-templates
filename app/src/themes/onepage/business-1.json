@@ -1,0 +1,176 @@
+{
+ "source": "elegant-free-multi-purpose-bootstrap-responsive-template",
+ "pages": {
+  "index": {
+   "htmlAttrs": {
+    "lang": "en"
+   },
+   "bodyAttrs": {
+    "id": "home"
+   },
+   "head": {
+    "template": "head-v1",
+    "values": {
+     "title_text_1": "Elegant Free Multi purpose Bootstrap Responsive Template"
+    }
+   },
+   "sections": [
+    {
+     "template": "header-v2",
+     "values": {
+      "a_href_1": "#features",
+      "a_text_1": "Features",
+      "a_href_2": "#about",
+      "a_text_2": "About",
+      "a_href_3": "#services",
+      "a_text_3": "Services",
+      "a_href_4": "#portfolio",
+      "a_text_4": "Portfolio",
+      "a_href_5": "#our-team",
+      "a_text_5": "Team"
+     }
+    },
+    {
+     "template": "hero-banner-v3",
+     "values": {
+      "h2_text_1": "Best Flat Responsive html Template",
+      "p_text_1": "Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et  dolore.",
+      "a_text_1": "Read More"
+     }
+    },
+    {
+     "template": "hero-text-v1",
+     "values": {}
+    },
+    {
+     "template": "features-v2",
+     "values": {}
+    },
+    {
+     "template": "about-v2",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "p_class_1": "text-center wow fadeInDown"
+     }
+    },
+    {
+     "template": "services-v1",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "h2_text_1": "Our Services",
+      "p_class_1": "text-center wow fadeInDown",
+      "h4_text_1": "Mobile App",
+      "h4_text_2": "Custom App",
+      "h4_text_3": "E-Commerce",
+      "h4_text_4": "CMS App",
+      "h4_text_5": "Product Dev",
+      "h4_text_6": "SharePoint"
+     }
+    },
+    {
+     "template": "portfolio-v3",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "p_class_1": "text-center wow fadeInDown"
+     }
+    },
+    {
+     "template": "our-team-v2",
+     "values": {}
+    },
+    {
+     "template": "business-stats-v1",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "h2_text_1": "Business Stats",
+      "p_class_1": "text-center wow fadeInDown",
+      "strong_text_1": "Completed",
+      "strong_text_2": "In Progress",
+      "strong_text_3": "Revenue"
+     }
+    },
+    {
+     "template": "pricing-v1",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "p_class_1": "text-center wow fadeInDown",
+      "div_text_1": "\n                                    Business\n                                ",
+      "div_text_2": "\n                                    Professional\n                                ",
+      "div_text_3": "\n                                    Extended\n                                "
+     }
+    },
+    {
+     "template": "testimonial-v1",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "p_class_1": "text-center wow fadeInDown",
+      "blockquote_text_1": "Contrary to popular belief, Lorem Ipsuis no simply random text. It has roots in a piece of classical Layears old. belief, Lorem Ipsuis not simply",
+      "h5_text_1": "James Bond",
+      "h6_text_1": "License to Drink Inc",
+      "blockquote_text_2": "Contrary to popular belief, Lorem Ipsuis no simply random text. It has roots in a piece of classical Layears old. belief, Lorem Ipsuis not simply",
+      "h5_text_2": "James Bond",
+      "h6_text_2": "License to Drink Inc",
+      "blockquote_text_3": "Contrary to popular belief, Lorem Ipsuis no simply random text. It has roots in a piece of classical Layears old. belief, Lorem Ipsuis not simply",
+      "h5_text_3": "James Bond",
+      "h6_text_3": "License to Drink Inc"
+     }
+    },
+    {
+     "template": "contact-us-v1",
+     "values": {
+      "h2_class_1": "section-title text-center wow fadeInDown",
+      "p_class_1": "text-center wow fadeInDown"
+     }
+    },
+    {
+     "template": "contact-v1",
+     "values": {
+      "strong_text_1": "Amazing Company, Inc."
+     }
+    },
+    {
+     "template": "footer-v1",
+     "values": {
+      "div_text_1": "\n                    © 2015 Company Name. Template by "
+     }
+    },
+    {
+     "template": "script-v1",
+     "values": {}
+    },
+    {
+     "template": "script-2-v1",
+     "values": {}
+    },
+    {
+     "template": "script-3-v1",
+     "values": {}
+    },
+    {
+     "template": "script-4-v1",
+     "values": {}
+    },
+    {
+     "template": "script-5-v1",
+     "values": {}
+    },
+    {
+     "template": "script-6-v1",
+     "values": {}
+    },
+    {
+     "template": "script-7-v1",
+     "values": {}
+    },
+    {
+     "template": "script-8-v1",
+     "values": {}
+    },
+    {
+     "template": "script-9-v1",
+     "values": {}
+    }
+   ]
+  }
+ }
+}
