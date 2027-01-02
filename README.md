@@ -17,7 +17,6 @@ https://liyanpengcode.github.io/website-templates/
 
 | 模板 | 名称 | 类型 |
 |---|---|---|
-| [agency](src/01-business/agency) | 创意代理 | 单页 |
 | [company-01](src/01-business/company-01) | 企业官网 1 | 多页 |
 | [company-02](src/01-business/company-02) | 企业官网 2 | 多页 |
 | [company-03](src/01-business/company-03) | 企业官网 3 | 多页 |
@@ -34,14 +33,12 @@ https://liyanpengcode.github.io/website-templates/
 | [consulting-01](src/01-business/consulting-01) | 商务咨询 | 单页 |
 | [consulting-02](src/01-business/consulting-02) | 商务咨询 | 多页 |
 | [it-company](src/01-business/it-company) | IT 公司 | 单页 |
-| [multipurpose](src/01-business/multipurpose) | 多用途官网 | 单页 |
 
 ## 餐饮酒店 `src/02-food-hotel/`
 
 | 模板 | 名称 | 类型 |
 |---|---|---|
 | [coffee-shop](src/02-food-hotel/coffee-shop) | 咖啡店 | 单页 |
-| [hotel](src/02-food-hotel/hotel) | 酒店 | 单页 |
 | [restaurant-01](src/02-food-hotel/restaurant-01) | 餐厅官网 | 多页 |
 | [restaurant-02](src/02-food-hotel/restaurant-02) | 餐厅单页 | 单页 |
 | [restaurant-03](src/02-food-hotel/restaurant-03) | 美食餐厅 | 单页 |
@@ -61,7 +58,6 @@ https://liyanpengcode.github.io/website-templates/
 
 | 模板 | 名称 | 类型 |
 |---|---|---|
-| [interior-01](src/04-real-estate/interior-01) | 室内设计 | 单页 |
 | [interior-02](src/04-real-estate/interior-02) | 家装设计 | 多页 |
 | [interior-03](src/04-real-estate/interior-03) | 室内装修 | 单页 |
 | [realestate-01](src/04-real-estate/realestate-01) | 房产公司 | 多页 |
@@ -76,7 +72,6 @@ https://liyanpengcode.github.io/website-templates/
 |---|---|---|
 | [education](src/05-education-culture/education) | 教育培训 | 多页 |
 | [music](src/05-education-culture/music) | 音乐 | 单页 |
-| [photography](src/05-education-culture/photography) | 摄影 | 单页 |
 | [school](src/05-education-culture/school) | 学校 | 单页 |
 | [wedding](src/05-education-culture/wedding) | 婚礼 | 单页 |
 
@@ -85,7 +80,6 @@ https://liyanpengcode.github.io/website-templates/
 | 模板 | 名称 | 类型 |
 |---|---|---|
 | [portfolio](src/06-resume/portfolio) | 个人作品集 | 单页 |
-| [resume-01](src/06-resume/resume-01) | 个人简历 | 单页 |
 | [resume-02](src/06-resume/resume-02) | 简历主页 | 单页 |
 
 ## 科技汽车 `src/07-tech-auto/`
@@ -95,9 +89,7 @@ https://liyanpengcode.github.io/website-templates/
 | [app-landing](src/07-tech-auto/app-landing) | App 推广 | 单页 |
 | [car-care](src/07-tech-auto/car-care) | 汽车养护 | 多页 |
 | [car-dealer](src/07-tech-auto/car-dealer) | 汽车销售 | 单页 |
-| [car-repair](src/07-tech-auto/car-repair) | 汽车维修 | 单页 |
 | [cloud-hosting](src/07-tech-auto/cloud-hosting) | 云主机 | 单页 |
-| [web-hosting](src/07-tech-auto/web-hosting) | 虚拟主机 | 单页 |
 
 ## 后台管理 `src/08-admin/`
 
