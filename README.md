@@ -21,7 +21,6 @@ https://liyanpengcode.github.io/website-templates/
 | [company-02](src/01-business/company-02) | 企业官网 2 | 多页 |
 | [company-03](src/01-business/company-03) | 企业官网 3 | 多页 |
 | [company-04](src/01-business/company-04) | 企业官网 4 | 多页 |
-| [company-05](src/01-business/company-05) | 企业官网 5 | 多页 |
 | [company-06](src/01-business/company-06) | 企业官网 6 | 多页 |
 | [company-07](src/01-business/company-07) | 企业单页 1 | 单页 |
 | [company-08](src/01-business/company-08) | 企业单页 2 | 单页 |
